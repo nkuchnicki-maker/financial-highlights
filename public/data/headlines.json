@@ -1,55 +1,62 @@
 {
-  "generatedAt": "2026-12-02T08:26:31.456Z",
+  "generatedAt": "2026-12-03T13:04:32.730Z",
   "sources": {
     "WSJ": [
       {
         "source": "WSJ",
-        "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
-        "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
-        "summary": "Nvidia stock rises as Jensen Huang briefs lawmakers behind closed doors",
-        "pubDate": "2026-12-01T08:46:18.000Z"
+        "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto",
+        "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+        "summary": "Tech rebound pauses as investors await Nvidia CEO's testimony and jobs report",
+        "pubDate": "2026-12-03T10:03:25.000Z"
       },
       {
         "source": "WSJ",
-        "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
-        "link": "https://www.wsj.com/finance/investing/warren-buffetts-advice-for-living-a-financially-savvy-life-637ec488?mod=rss_markets_main",
-        "summary": "The legendary financial guru spoke so prolifically for so many years that if you had a finance question, there is a good chance he has answered it.",
-        "pubDate": "2026-12-02T04:59:00.000Z"
+        "title": "A Budget Crisis Looms. Babies to the Rescue?",
+        "link": "https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef?mod=rss_markets_main",
+        "summary": "Plus, the bitcoin blues are back",
+        "pubDate": "2026-12-03T11:38:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks",
-        "link": "https://www.wsj.com/finance/stocks/nyse-and-nasdaq-rivalry-shifts-to-a-new-battleground-tokenized-stocks-7a7911e7?mod=rss_markets_main",
-        "summary": "Both exchanges are launching their own plans to offer investors digital tokens that represent traditional shares.",
-        "pubDate": "2026-12-02T03:00:00.000Z"
+        "title": "Greenspan and Buffett Embodied Peak Human",
+        "link": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
+        "summary": "Plus, AI’s revenue effects, productivity and interest rates, and an economics retraction.",
+        "pubDate": "2026-12-03T11:13:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes",
-        "link": "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413?mod=rss_markets_main",
-        "summary": "The AI rich skew younger, making them more likely to be single and without the traditional markers of adulthood.",
-        "pubDate": "2026-12-02T02:00:00.000Z"
+        "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
+        "link": "https://www.wsj.com/finance/medicare-for-all-is-a-ways-off-health-insurers-have-a-more-immediate-problem-7135b0aa?mod=rss_markets_main",
+        "summary": "The bigger risk for investors is a steady, bipartisan push to squeeze insurers.",
+        "pubDate": "2026-12-03T10:30:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "Why Buffett’s Philosophy Is More Relevant Than Ever",
-        "link": "https://www.wsj.com/finance/investing/why-buffetts-philosophy-is-more-relevant-than-ever-895dba62?mod=rss_markets_main",
-        "summary": "The legend’s deliberate approach seems out of sync with the times, but many investors say it remains a recipe for success.",
-        "pubDate": "2026-12-02T01:07:00.000Z"
+        "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+        "link": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
+        "summary": "Prominent figures in crypto and cybersecurity worry that AI-fueled discoveries could undermine encryption tools used by digital currencies.",
+        "pubDate": "2026-12-03T09:47:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
-        "link": "https://www.wsj.com/finance/investing/warren-buffett-tribute-video-20c6dc84?mod=rss_markets_main",
-        "summary": "Watch a retrospective on philanthropist and businessman Warren Buffett, one of the best known investors in the world.",
-        "pubDate": "2026-12-02T00:15:00.000Z"
+        "title": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
+        "link": "https://www.wsj.com/business/cahill-gordon-is-the-latest-storied-law-firm-fighting-for-its-future-accfd933?mod=rss_markets_main",
+        "summary": "The century-old firm is trying to merge with a larger rival, but those efforts have hit roadblocks as industry convulsions continue.",
+        "pubDate": "2026-12-03T00:48:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "I Read All 59 of Warren Buffett’s Annual Letters. These Are the Best Parts.",
-        "link": "https://www.wsj.com/finance/i-read-all-59-of-warren-buffetts-annual-letters-these-are-the-best-parts-068f834a?mod=rss_markets_main",
-        "summary": "The Berkshire Hathaway notes, stretching back to 1965, trace the company’s evolution with humor and personality.",
-        "pubDate": "2026-12-01T23:59:00.000Z"
+        "title": "Nvidia Testimony Continues",
+        "link": "https://www.wsj.com/finance/stocks/nvidia-testimony-continues-113ca8d3?mod=rss_markets_main",
+        "summary": "Plus, tech stocks fall and Warren Buffett’s death draws tributes",
+        "pubDate": "2026-12-02T21:19:00.000Z"
+      },
+      {
+        "source": "WSJ",
+        "title": "Bipartisan Energy Bill Has Many Winners",
+        "link": "https://www.wsj.com/finance/investing/bipartisan-energy-bill-has-many-winners-87268541?mod=rss_markets_main",
+        "summary": "Easier permitting will benefit renewable energy and traditional energy infrastructure alike.",
+        "pubDate": "2026-12-02T10:30:00.000Z"
       },
       {
         "source": "WSJ",
@@ -64,160 +71,181 @@
         "link": "https://www.wsj.com/finance/stocks/the-dot-com-crash-was-good-for-housing-stocks-investors-are-betting-on-a-repeat-015cb2bf?mod=rss_markets_main",
         "summary": "Shares in home builders are rallying as a rush into bonds puts downward pressure on mortgage rates.",
         "pubDate": "2026-11-30T10:30:00.000Z"
-      },
-      {
-        "source": "WSJ",
-        "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
-        "link": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_markets_main",
-        "summary": "The tech industry’s recent history is fueling hopes that as AI models become more powerful, intractable problems will become solvable. But drug discovery is messier than that.",
-        "pubDate": "2026-11-29T10:30:00.000Z"
       }
     ],
     "Financial Times": [
       {
         "source": "Financial Times",
-        "title": "Asian stocks pick up as AI demand resumes",
-        "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
-        "summary": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
-        "pubDate": "2026-12-02T07:00:51.000Z"
+        "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+        "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+        "summary": "Circle and other US digital asset firms down in pre-market trading",
+        "pubDate": "2026-12-03T12:54:04.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "How tight are US financial conditions, actually?",
-        "link": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4?syn-25a6b1a6=1",
-        "summary": "The Federal Reserve can’t outsource monetary policy",
-        "pubDate": "2026-12-02T06:30:01.000Z"
+        "title": "How much of US power demand is actually real?",
+        "link": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2?syn-25a6b1a6=1",
+        "summary": "The dilemma is relevant after Congress passed a long-sought permitting reform bill to speed up infrastructure construction",
+        "pubDate": "2026-12-03T12:00:07.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
-        "link": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
-        "summary": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat",
-        "pubDate": "2026-12-02T05:01:01.000Z"
+        "title": "Can AI crack encryption?",
+        "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+        "summary": "New models’ advancing capabilities raise concerns over the risks of data leaks in banking and commerce",
+        "pubDate": "2026-12-03T11:55:16.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "The equity bears have it wrong — a collapse is not on the cards",
-        "link": "https://www.ft.com/content/9bca0c8c-2f1f-4f63-9473-44d0ed1256a5",
-        "summary": "Shares look attractive again after the recent correction, given growth expected next year",
-        "pubDate": "2026-12-02T05:00:12.000Z"
+        "title": "All-night stock trading is here, but it won’t make investors richer",
+        "link": "https://www.ft.com/content/e31ee12f-d5b0-4152-9021-460a759ff8c4?syn-25a6b1a6=1",
+        "summary": "Evidence shows that dealing is most efficient when it is concentrated",
+        "pubDate": "2026-12-03T10:17:35.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Warren Buffett dies at 96",
-        "link": "https://www.ft.com/content/f46c6435-365c-41e3-866e-84f205931184?syn-25a6b1a6=1",
-        "summary": "Death of former Berkshire Hathaway chief and legendary investor marks end of an era for the conglomerate",
-        "pubDate": "2026-12-02T05:00:00.000Z"
+        "title": "Elliott wants Northern Star to open $26bn takeover talks with Gold Fields",
+        "link": "https://www.ft.com/content/2f7a77f4-6c4b-4c5d-9d7f-44bf60311958?syn-25a6b1a6=1",
+        "summary": "Activist investor believes improved A$38.5bn bid is good enough for Northern Star to open talks",
+        "pubDate": "2026-12-03T07:30:37.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Warren Buffett, America’s legendary investor, dies at 96",
-        "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-        "summary": "Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway",
-        "pubDate": "2026-12-02T00:05:58.000Z"
+        "title": "The Buffett exception",
+        "link": "https://www.ft.com/content/bb43ecc2-1db4-41f0-a693-283858236889?syn-25a6b1a6=1",
+        "summary": "He did things other bosses shouldn’t, and we loved him for it",
+        "pubDate": "2026-12-03T06:30:04.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "US approves sweeping overhaul of energy infrastructure development",
-        "link": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
-        "summary": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
-        "pubDate": "2026-12-01T23:15:17.000Z"
+        "title": "UK pension funds’ exposure to British stocks falls to record low",
+        "link": "https://www.ft.com/content/251f1ff0-80f6-4953-9df7-26c6862820c2",
+        "summary": "Defined benefit schemes’ allocation to London-listed equities drops to 0.65% of total assets despite government calls for greater domestic investment",
+        "pubDate": "2026-12-03T05:00:15.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "BlackRock turns bullish on US stocks following tech sell-off",
-        "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-        "summary": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
-        "pubDate": "2026-12-01T22:06:28.000Z"
+        "title": "Your stodgy bond fund may be turning into a bet on AI",
+        "link": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
+        "summary": "IT and data technology bonds now make up 6.3% of the FTSE US broad investment grade index, from 4.2% last year",
+        "pubDate": "2026-12-03T05:00:05.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
-        "link": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
-        "summary": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023",
-        "pubDate": "2026-12-01T21:10:55.000Z"
+        "title": "Shipowners resort to double oil transfers to evade Iranian threats",
+        "link": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1",
+        "summary": "Traders are finding even more roundabout ways to ensure oil can still get exported from the Strait of Hormuz",
+        "pubDate": "2026-12-03T05:00:05.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Will Kevin Warsh ruin Christmas?",
-        "link": "https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4?syn-25a6b1a6=1",
-        "summary": "Could a Federal Reserve rate increase trigger another market selloff?",
-        "pubDate": "2026-12-01T21:00:00.000Z"
+        "title": "Nvidia CEO Jensen Huang to publicly testify about spy scandal",
+        "link": "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1",
+        "summary": "US Senate to grill chipmaker boss on his affair with an alleged Chinese spy",
+        "pubDate": "2026-12-03T05:00:00.000Z"
       }
     ],
     "Bloomberg": [
       {
         "source": "Bloomberg",
-        "title": "Gold Fields (GFI) Raises Cash Part of Bid For Miner Northern Star",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star",
-        "summary": "Gold Fields Ltd. sweetened its takeover bid for Australia’s biggest gold miner Northern Star Resources Ltd., lifting the cash component of an earlier offer that was rejected by the target company.",
-        "pubDate": "2026-12-02T06:36:32.000Z"
+        "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
+        "summary": "Global government bonds extended gains after concerns about artificial intelligence security triggered a steep selloff in Bitcoin and banking stocks, raising demand for safer assets.",
+        "pubDate": "2026-12-03T11:18:39.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Bull Markets Don't Go in Straight Lines: Market Analysis",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-02/bull-markets-don-t-go-in-straight-lines-3-minutes-mliv-video",
-        "summary": "Anna Edwards, Guy Johnson, Tom Mackenzie and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-        "pubDate": "2026-12-02T08:12:47.000Z"
+        "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-03/economist-sahm-sees-good-jobs-picture-fed-rate-tension-video",
+        "summary": "Claudia Sahm, chief economist at New Century Advisors, says the overall jobs picture “is a good one,” ahead of Friday’s November employment report. She also discusses her concerns over communication from the Federal Reserve, saying she believes the central bank eventually “does t",
+        "pubDate": "2026-12-03T12:59:38.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Gold Holds Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
-        "summary": "Gold held a decline as strong US jobs data pushed the dollar and Treasury yields higher, affirming bets for an interest-rate hike by the Federal Reserve next week.",
-        "pubDate": "2026-12-02T00:06:09.000Z"
+        "title": "Sweden Suspends Approval of New Data Center Grid Connections",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-03/sweden-suspends-approval-of-new-data-center-grid-connections",
+        "summary": "Sweden suspended approvals for major new electricity connections until the end of June as a surge in data-center demand threatens to overwhelm the grid and drive power prices even higher.",
+        "pubDate": "2026-12-03T12:52:26.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Lunate Targets New Fundraise",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-02/lunate-targets-new-fundraise-video",
-        "summary": "Lunate is looking to raise at least $23 billion for its flagship funds, with firms around the world expressing interest in backing the funds, Bloomberg’s Swetha Gopinath reports.\n (Source: Bloomberg)",
-        "pubDate": "2026-12-02T07:59:45.000Z"
+        "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+        "summary": "US futures fell on Thursday as traders retreated from risk assets. Bitcoin sank to a two-year low and Nvidia Corp. shares slipped ahead of more testimony from Chief Executive Officer Jensen Huang.",
+        "pubDate": "2026-12-03T12:47:28.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Softbank, BAT Headline $1.5 Billion Equity Deal Boom in India",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-02/softbank-bat-headline-1-5-billion-equity-deal-boom-in-india",
-        "summary": "India’s equity capital markets are extending their revival into December with almost $1.5 billion in block trades and institutional share sales this week adding to the momentum after record foreign buying fueled a rally in local stocks.",
-        "pubDate": "2026-12-02T07:40:28.000Z"
+        "title": "Copper Gives Up Gains as Risk-Off Mood Sweeps Through Markets",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-03/copper-advances-for-third-day-as-ai-trade-regains-momentum",
+        "summary": "Copper turned lower as a risk-off mood swept through financial markets, with equities and Bitcoin tumbling on the back of growing concerns over the impact of artificial intelligence on digital encryption standards.",
+        "pubDate": "2026-12-03T04:58:12.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Sterling Under Pressure Against Strong US Dollar",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/sterling-under-pressure-against-strong-us-dollar",
-        "summary": "The UK currency is headed for its worst year against the dollar since 2022",
-        "pubDate": "2026-12-02T07:38:42.000Z"
+        "title": "Stocks Fall as Bitcoin Rout Spurs Flight From Risk: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+        "summary": "Traders pulled back from risk after a plunge in Bitcoin, sending stocks lower and prompting a flight to the safety of bonds.",
+        "pubDate": "2026-12-02T22:03:46.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Europe’s Gas Buffers Are Plunging at Fastest Pace in a Decade",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade",
-        "summary": "Europe is burning through its natural gas inventories at the fastest pace in a decade, leaving the region exposed to potential price shocks later this winter and adding strain to already struggling economies and consumers.",
-        "pubDate": "2026-12-02T07:37:59.000Z"
+        "title": "London Stock Picker Vikram Kumar Plans Hedge Fund Relaunch in Dubai",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-03/london-stock-picker-vikram-kumar-plans-hedge-fund-relaunch-in-dubai",
+        "summary": "Vikram Kumar, who returned capital from his London-based hedge fund two years ago, is preparing to start running external cash again with bets that artificial intelligence, geopolitics and higher rates have created the widest gap between corporate winners and losers in decades.",
+        "pubDate": "2026-12-03T12:28:35.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Warren Buffett Dies at 96; Nvidia’s Huang Faces Congress",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-02/horizons-middle-east-africa-12-2-2026-video",
-        "summary": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in the",
-        "pubDate": "2026-12-02T07:34:42.000Z"
+        "title": "Dangote’s Share Slump Pushes Ghana to Top Africa’s Stock Markets",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-03/dangote-s-share-slump-pushes-ghana-to-top-africa-s-stock-markets",
+        "summary": "Ghana’s stock market overtook Nigeria’s as Africa’s best performer this year in local-currency terms after a retreat in newly listed Dangote Petroleum Refinery and Petrochemicals FZE dragged down Nigerian equities.",
+        "pubDate": "2026-12-03T12:27:50.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "What Set Warren Buffett Apart as an Investor?",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-02/what-set-warren-buffett-apart-as-an-investor-video",
-        "summary": "Warren Buffett’s distinction was not simply intellect, but emotional intelligence and self-control, according to Bloomberg Opinion columnist John Authers. The longtime Berkshire Hathaway Inc. investing legend died Tuesday at 96. (Source: Bloomberg)",
-        "pubDate": "2026-12-02T07:26:12.000Z"
+        "title": "New Natural Gas Pipelines Will Become the Key Test for US Permitting Bill",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/new-natural-gas-pipelines-will-become-the-key-test-for-us-permitting-bill",
+        "summary": "Energy executives hope the legislation will ease the slowness and friction involved in building new infrastructure.",
+        "pubDate": "2026-12-03T12:23:28.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "How Warren Buffett Influenced Chinese Investing",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-02/how-warren-buffett-influenced-chinese-investing-video",
-        "summary": "If there’s one thing Chinese and American investors can agree on, it’s the greatness of Warren Buffett. Here’s a look back at the billionaire’s investments in China. (Source: Bloomberg)",
-        "pubDate": "2026-12-02T07:24:32.000Z"
+        "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
+        "summary": "Japan’s ability to defend the yen is coming under scrutiny as the currency slides deeper past 160 per dollar, with broad-based strength in the greenback and limited opportunity to burn speculative traders.",
+        "pubDate": "2026-12-03T03:33:39.000Z"
       }
     ],
     "Barron's": [
+      {
+        "source": "Barron's",
+        "title": "Warren Buffett, World’s Greatest Investor, Dies at 96",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3JHcjZmTUgxRWtEVmx3dlBSSlk0eXZ1WngxbF9GSFpwSHgzYkhrTDlkN3RvM2hFdXh3cHo5Ny1nalUyYWF2Z3oxN2tHcXRpX1FmeU91LUVJWGU3NDhqdWdvdEJJYUJhSGFUbGNHSmIyYkhDek14VXV6bDJydld1dF80Zy16NG8?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-02T00:59:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKekpjQmZrTkJIa2lfVjBZd2l2VFFnSktxT2lGUGRfRVM4MXNiYzlYdUhfc3g4ME5WaTBncmE3a0x4bFFaNV9wQ0tjNGZtZVV6d0ZlMTMwNlJYYmo0Z3R5cnlfLWRwVDlGdl9Ccm9jaVl0Zm93OVlFZnlVSnI?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-03T10:47:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "Credo Beats Expectations But a Shrinking Margin Weighs on the Stock",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZklsdmhiNTl5UG1vbEl3b1FKLTQtZFZOd1V4X21YSXZHVVBXaVlCeHl6SDdQTHdSWXdGNktCVGlON0NfckExM29qWV8yYjZJUzRlbDlsYlRDc25heHJoWFdnbGtiR0N4ZnYyR2VFWjFIblVEZi1GOXNjWWdEMDV6Y3BONC16Zw?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-02T10:55:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "How Much Could SpaceX Pay for Tesla Stock in a Merger?",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTRW4xVjBvZU5SV0ZqYTBjZHZMWmN0aDlYRjB2RFdNOFlKdFZZV0xrcUVMQzVvS3FQMUYzempuZzdYMURSUUVLTTlrcUxfeWVLQ3l2YnotVXlzbDk0dFl5enhfS193RmJMWHBfczhKSHBkOER6OXpjS09ZWjVGZw?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-02T15:05:00.000Z"
+      },
       {
         "source": "Barron's",
         "title": "Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market",
@@ -227,138 +255,110 @@
       },
       {
         "source": "Barron's",
-        "title": "Nvidia Gains on Trump’s Government Stake Plan as Huang Heads to Washington",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yblplQUFzOFZfc3RlSnNVTnlDWU4xcnd5S2drd2FzQThWTGRwOThWWDI4TFBaSUNUUlRhWUQ1YmVUcTB5QWF4Zkc1U2RVNFdPdEFPaV96QlRTQ08tZEJCRllfZ3kyVDBicTRJaXhWcktjbmk4OVVpaUtnRC0?oc=5",
+        "title": "Nvidia’s Washington Problem Isn’t Over as the Stock Falls",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
         "summary": "",
-        "pubDate": "2026-12-01T15:59:00.000Z"
+        "pubDate": "2026-12-02T18:00:00.000Z"
       },
       {
         "source": "Barron's",
-        "title": "Credo Beats Expectations But a Shrinking Margin Weighs on the Stock",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZklsdmhiNTl5UG1vbEl3b1FKLTQtZFZOd1V4X21YSXZHVVBXaVlCeHl6SDdQTHdSWXdGNktCVGlON0NfckExM29qWV8yYjZJUzRlbDlsYlRDc25heHJoWFdnbGtiR0N4ZnYyR2VFWjFIblVEZi1GOXNjWWdEMDV6Y3BONC16Zw?oc=5",
+        "title": "Intel Falls on Report of Delay at Musk’s Terafab Manufacturing Plant in Texas",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRjd1NVlZelJUd3hCUFBtUU12WGY1c1pDWEkxRVRsNUJpaUhLSEVaMWstem8yQmFUU1R1ZWxid1JrcXc5TVhjZlR4TFZPaEVqS0RndjlEYTdfRUUybmVoUmJuaExwZXZBM2lfLTBYWEdHTm1wamJhWkZweXFwOWxlc2FMQ1dFTkl0NXhndHNfRnR2UUU?oc=5",
         "summary": "",
-        "pubDate": "2026-12-01T22:13:00.000Z"
+        "pubDate": "2026-12-02T17:42:00.000Z"
       },
       {
         "source": "Barron's",
-        "title": "Cerebras Stock Jumps 25%. A Shock Nvidia Deal Turns Threat into Ally.",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd3JydzJzanJibzVta21XSnpsSnhScE55QlBEdU5XZV9TX2RVTWFEODFIR1dBclJfS0xBd29sYUJLdlZnRFhLREUtY0haeTRnd0lPSm1ZSmg5SmlaOE03MWxtcU92dFJuUFl4NHB4S0xWaWo5ckFwSmZKU20wSy0wOVZR?oc=5",
+        "title": "Salesforce Isn’t Worried About AI Disruption. The Market Still Is.",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTXdvRE9OVWR0WkFqaFN0b0JvV2lIWVEtSnBOSTdXLW5xMGN4akxxUGFPVkF1NE45UmFScmFPV2xhdFpIakNPOTItQXRXS1V0MXR3ZkNxSHBJVlJpamFOMmFiZ3RnckVpSWJ1ZFo1b2VyTkppVFFhblhuQkFNZw?oc=5",
         "summary": "",
-        "pubDate": "2026-12-01T18:35:00.000Z"
+        "pubDate": "2026-12-03T10:51:00.000Z"
       },
       {
         "source": "Barron's",
-        "title": "Cerebras Stock Jumps 25% After Shock Nvidia Announcement",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Yb1c2VE9VclFYOU00cXdrSHdOeERyY19XUUhFeE51d2RpR3A4S0VPV0swcklhcXB4Q2dtcHVyRXplRHlpbTA5NE9JUlpOckZPWmhRVkd1NWM2R3llNXdnNzBRb25yZ1BXY0ZwQWh0NjhmMHplQ2pDYg?oc=5",
+        "title": "Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTnQtd3R6ajR0MzR1b3VNRk9xQlVFejNiU3BhelhQTXhodDlGRm91cUdSbE9YdVhWRFIybGNJYkM3V3Q3Mm9HZ2Q2X3ZKNVdGczRtOEpYYUlESEZjNGNtMGg1VzNzOEdEU2xsMzdzSHpHbldFSXNnVXk0eXFlZ0xQQ2JZRl9qbWM?oc=5",
         "summary": "",
-        "pubDate": "2026-12-01T15:22:00.000Z"
+        "pubDate": "2026-12-01T19:24:00.000Z"
       },
       {
         "source": "Barron's",
-        "title": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally—and a Software Downturn",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVBRNkVWZUxTOVhsdDN2WkV2QXZydnB2NkoyNEoxNTh0TXY1c1FDSzlPWEczQWV0dFZ3OUh3MVYyd0FjVFMtVERSTnVVMFNIeUtkbTFLc2dmbk5rOVdMLWlfaFNQS0N5Z0VqMW01cDNWcExQQzN2WjhXQng2UEx5LVFWNXJObGU2TXdR?oc=5",
+        "title": "What’s Ahead for Berkshire After Buffett’s Death: Dividends, More Buybacks, Earnings Calls?",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVURod19kNnNPaG02ZC1Wdl9PM1YyUTF5bENHazFJWWxxUVBuQVp4Wmo2cGNfSVFaN01tVTZnTHRYX25sYUc1QXVHeC0yM1lrS1V4V2tHdGRNd1U0U2I1VUNXVDdXSDJCdEUzblk3NDcxRmJ2eTFodUxxZnFNaHd1c25PaDl2MWV4?oc=5",
         "summary": "",
-        "pubDate": "2026-11-30T20:35:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TWHNxOUpBNmtFeWoxT3haYTMzYlFfSEp4RGpFT3VjZXlhbkxUV2g5cm43XzU4aXlyZWJHeWlIR1A0UExsVDhsTUItV0RZc2VINXZZVUFVZlY5dTJhWXFVMWlQWlJZLXF4eDV6aXB4YXRaUWJvYXdKM2lR?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-01T23:50:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Why Quantum Stocks Aren’t Sweating Anthropic’s Encryption Breakthrough",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQVlxbmxldWdDVFlSRTM3S0pCbjh0M3dZdXhXTlBHcmc5dzNjLXppSzlXYy1lRnNfWGdBSzVBczFCVmJyQVBJdlZpSkczVUVEdWUtUm5oMFQtYlg0SFpwak1mREhNRlBfQkdZM3VFanN2NUFVSm1OWjdaZXpnOHNGdFpOSQ?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-01T19:00:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Micron Stock Is Rebounding, but a Rival Is Coming for the U.S. Memory Market",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NU0tIMEVIcm55UFBBQ3NGSFh5OFNCQlNlYTRXOVBxYXJObUJRaFRDbXZaUWdubEk0VHRmazlRRVFnZktQUFAxcHo5R0hiX1p5VEZ3b2xZS3A4dmJjZnFhUjcxallHcW9sN0pYRFp4TjVFTm1sY0E?oc=5",
-        "summary": "",
-        "pubDate": "2026-11-30T18:33:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Why Clearing a High Bar on Earnings Wasn’t Enough to Save Okta Stock",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01VENPajdpcjFIYVRXYWdMb2xpLXJrbHhablhnUkJaRURxbVRfdzRLa1plUllUSDE2bTVDRmNkYXZueUdvT2JBNFR1SXZkeUxUOGdIYkxJcFE3dlhrZ1BGYmNZeUxvbUg3Zjd6aHBSdDBiVm1udGc?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-01T21:51:00.000Z"
+        "pubDate": "2026-12-02T15:30:00.000Z"
       }
     ],
     "MarketWatch": [
       {
         "source": "MarketWatch",
-        "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-        "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-        "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-        "pubDate": "2026-12-02T03:15:00.000Z"
+        "title": "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.",
+        "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
+        "summary": "Most experts expect housing-market conditions to improve in 2027, but buyers and sellers will continue to face some familiar pressures.",
+        "pubDate": "2026-12-03T13:01:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-        "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-        "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
-        "pubDate": "2026-12-02T01:07:00.000Z"
+        "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+        "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+        "summary": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
+        "pubDate": "2026-12-03T12:56:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-        "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-        "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
-        "pubDate": "2026-12-02T01:00:00.000Z"
+        "title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
+        "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+        "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+        "pubDate": "2026-12-03T12:40:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-        "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-        "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-        "pubDate": "2026-12-02T00:30:00.000Z"
+        "title": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
+        "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
+        "summary": "Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.",
+        "pubDate": "2026-12-03T12:28:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-        "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-        "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
-        "pubDate": "2026-12-02T00:30:00.000Z"
+        "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+        "link": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
+        "summary": "Of the major  Wall Street investment banks, Bank of America’s index target for 2027 is the most conservative, while Jefferies and Deutsche Bank are the most bullish.",
+        "pubDate": "2026-12-03T12:11:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-        "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-        "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-        "pubDate": "2026-12-02T00:00:00.000Z"
+        "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+        "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+        "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
+        "pubDate": "2026-12-03T11:16:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-        "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-        "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-        "pubDate": "2026-12-01T23:45:00.000Z"
+        "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
+        "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+        "summary": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
+        "pubDate": "2026-12-03T10:38:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
-        "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-        "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
-        "pubDate": "2026-12-01T22:55:00.000Z"
+        "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
+        "link": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
+        "summary": "Malin Akerman has a private disco in her new Connecticut home, complete with a mixing deck and a smoke machine.",
+        "pubDate": "2026-12-03T10:01:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-        "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-        "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
-        "pubDate": "2026-12-01T22:03:00.000Z"
+        "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
+        "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+        "summary": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?",
+        "pubDate": "2026-12-03T05:01:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-        "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-        "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
-        "pubDate": "2026-12-01T21:58:00.000Z"
+        "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
+        "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+        "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+        "pubDate": "2026-12-03T04:36:00.000Z"
       }
     ]
   }
