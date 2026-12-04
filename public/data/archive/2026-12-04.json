@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T19:33:58.526Z",
+  "curated": [
+    {
+      "source": "WSJ",
+      "title": "Stock Market Today: Nvidia Shares Lead Renewed Slide in Tech Shares",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+      "summary": "Bitcoin slips below $50,000; Bonds rally after weak jobs report",
+      "pubDate": "2026-12-04T10:21:45.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 9
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+      "pubDate": "2026-12-04T18:33:00.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 7
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wall Street stocks fall after new AI fears spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "summary": "Two-year Treasuries rally following weak US payrolls data",
+      "pubDate": "2026-12-04T17:33:08.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 7
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "summary": "US stocks tumbled as weaker-than-expected employment data and heightened jitters over the artificial-intelligence trade dented hopes that equities would rally into year-end after weeks of turbulence.",
+      "pubDate": "2026-12-03T22:25:57.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 7
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
+      "summary": "Short covering and mechanical position shuffling have contributed to the stock market’s quick rebound. Now investors are wondering if the rally has anything more fundamental going for it.",
+      "pubDate": "2026-12-04T13:40:11.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 6
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Copper Retreats as AI Jitters, Weak US Jobs Data Hit Markets",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
+      "summary": "Copper fell for the first time in four days as a selloff in technology stocks and unexpectedly weak US employment data weighed on investor sentiment, overshadowing signs of tight physical supplies in China.",
+      "pubDate": "2026-12-04T03:38:41.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 6
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+      "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+      "summary": "Freedom Holding Corp.’s stock was falling by 30% and losing more than $3 billion in market cap as SEC alleges fraud against the company and its CEO.",
+      "pubDate": "2026-12-04T18:19:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 4
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Bitcoin Drops Below $50,000 on AI-Driven Encryption Fears",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "summary": "Bitcoin fell below a key $50,000 support threshold, deepening a selloff that has wiped out most of the gains made since Wall Street opened the cryptocurrency market to a new generation of investors.",
+      "pubDate": "2026-12-04T18:03:45.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 4
+    },
+    {
+      "source": "WSJ",
+      "title": "The Bond Market Is Flashing a New Warning on AI",
+      "link": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+      "summary": "Seemingly calm credit markets are concealing underlying troubles.",
+      "pubDate": "2026-12-01T10:30:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 4
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Why has the stock market’s most famous predictor failed?",
+      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+      "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
+      "pubDate": "2026-12-04T18:35:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 3
+    },
+    {
+      "source": "Bloomberg",
+      "title": "World Economic Forum Offers ECB’s Lagarde Role of Chair",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
+      "summary": "The World Economic Forum has offered the role of chairwoman to the former European Central Bank President Christine Lagarde as the Swiss think tank known for its annual Davos meeting looks to put the controversies surrounding the departure of founder and former chairman Klaus Sch",
+      "pubDate": "2026-12-04T17:49:09.000Z",
+      "tags": [
+        "macro"
+      ],
+      "relevance": 3
+    },
+    {
+      "source": "Bloomberg",
+      "title": "OpenAI and Nvidia Add to AI Worries Ahead of Negative Payrolls Print",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-surveillance-12-4-2026-video",
+      "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+      "pubDate": "2026-12-04T17:30:54.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 3
+    },
+    {
+      "source": "WSJ",
+      "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
+      "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
+      "summary": "Surges in share supply have historically dragged on the market.",
+      "pubDate": "2026-12-04T10:30:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 3
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "pubDate": "2026-12-04T19:15:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "WSJ",
+      "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+      "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+      "summary": "Freedom Holding, run by Kazakhstani Timur Turlov, faked holdings in big deals like Airbnb, the agency says.",
+      "pubDate": "2026-12-04T18:58:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Barron's",
+      "title": "Micron Stock Falls as New Memory Rival Is Listing on the U.S. Market",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FSDc2S0pBZDE1dTNfZjF6TUVmaUVqUDVNdFVDRzliakZFTkhjUVZ0WEN5djRCNEUzOHhOazhSSFBNX1NxeW10RGxtRnQ3X0JYSm1UYlFPUE0xZS1LelZLeEJVX2xER1NnMGxUbnZGaDdhdlRUaDUzNWZfTVlOTVU?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T17:21:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Barron's",
+      "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T16:46:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Barron's",
+      "title": "SentinelOne Stock Pops on Renewed Cybersecurity Fears and Solid Earnings",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IYlhLRXhpSVBvemNtM0NsZVVXZkhyQVp5Q3RkUk1rTFNEV1V4aE4xODdRc2ExOTlOaFhROTkzbzRLbldDdVBYbmJjbm52MTBrN253M1NGa1gxZEFHUFMxSmdNS0FFajBkOVZrNUxPNzI5ck9UZlkwd25NbG5xXzg?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T16:28:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anthropic to join Nasdaq 100 on December 21",
+      "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+      "summary": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
+      "pubDate": "2026-12-04T08:03:12.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gold has taken a turn for the weird",
+      "link": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
+      "summary": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way",
+      "pubDate": "2026-12-04T05:00:13.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
+      "link": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
+      "summary": "TeraWulf’s bond offering will cover cost of building Kentucky facility",
+      "pubDate": "2026-12-04T04:00:32.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "WSJ",
+      "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
+      "link": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
+      "summary": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different—and far more willing to share those views when the stock underperforms.",
+      "pubDate": "2026-12-04T02:04:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Barron's",
+      "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPUzJnU0RvMVhTSi1EeGZ4WE5aVmdfQy1XX2U1Q3Z6M2FDSGozUlc4NVctVWVNc3pGcVlhQlFXcWVuM252RTNqUDBUSXJEN3VGRlZhdUF4ZDhBb2FFTC1GeEVBeE5VRl9FOTBQR1pHUXI3ZUk0ZmxZ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T19:06:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
+      "pubDate": "2026-12-04T19:30:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "WSJ",
+      "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+      "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+      "summary": "Wall Street Journal articles had cast doubt on the fraudster’s background and promise of “guaranteed” returns.",
+      "pubDate": "2026-12-04T19:24:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "MarketWatch",
+      "title": "This hedge-fund manager says these two stocks could be the real AI play",
+      "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+      "summary": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
+      "pubDate": "2026-12-04T17:49:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "Barron's",
+      "title": "GE Vernova Stock Drops as Analyst Cuts Price Target by More Than Half",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2V3YkdEb2FBQlUzZHlqMjVQc0tqbmxhMGQ1Q0ZoNks4ZjlKc1JDNWQ2U0NsNjBfTWVNaFZkQ29UVC1nR1NFUUpfeWttTEVUaDZaRHlSZmhYdWYxWnBaTHlEeE5XaXJtTUVXSE1DTU5tUEtTNGoxQ3NGZzktX184LXNEbTE2VjJEdEM4UnZrZGRKQWc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T16:13:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "Barron's",
+      "title": "Nvidia Stock Plummets on Report of 10-Q Delay. The Huang 2.0 Era Is Looking Chaotic.",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFsN3lhUTZaZl85LURtWVgxd3QyM2RXMTdjNTcwbU9hT1NqME96RWdrLXU4cVJLSVFlZ085QUdTSVpia04teGZyeDUxdHhiRzhLNFNNb1VfS01wajVCQlBZZWdKQWpQdVRMczFVNjl3TlFOeTNTQWdTby1rTF9ZTWRkSQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T15:21:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "Financial Times",
+      "title": "How I defeated Lord Vol-demort in November",
+      "link": "https://www.ft.com/content/13385607-f507-4ccb-b8dc-66bb5190fd19?syn-25a6b1a6=1",
+      "summary": "For equities, it was one of the most volatile months in half a decade",
+      "pubDate": "2026-12-04T12:00:03.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gold Fields goes against the commodity M&A rule book",
+      "link": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1",
+      "summary": "South African miner improves its bid for Northern Star by offering a dollop of cash, but it is unlikely to be the final word in the saga",
+      "pubDate": "2026-12-04T05:00:13.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    }
+  ],
+  "all": [
+    {
+      "source": "WSJ",
+      "title": "Stock Market Today: Nvidia Shares Lead Renewed Slide in Tech Shares",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+      "summary": "Bitcoin slips below $50,000; Bonds rally after weak jobs report",
+      "pubDate": "2026-12-04T10:21:45.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+      "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+      "summary": "Wall Street Journal articles had cast doubt on the fraudster’s background and promise of “guaranteed” returns.",
+      "pubDate": "2026-12-04T19:24:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+      "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+      "summary": "Freedom Holding, run by Kazakhstani Timur Turlov, faked holdings in big deals like Airbnb, the agency says.",
+      "pubDate": "2026-12-04T18:58:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "How One Walmart Executive Changed Card Fees Everywhere",
+      "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
+      "summary": "Mike Cook wanted lower fees and more options for debit-cards and credit-cards. “To be a great negotiator, you have to be someone who’s not afraid of conflict.”",
+      "pubDate": "2026-12-04T17:01:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Potato Chips Are Trouncing Microchips. Don’t Overpay.",
+      "link": "https://www.wsj.com/finance/investing/potato-chips-are-trouncing-microchips-dont-overpay-8a413546?mod=rss_markets_main",
+      "summary": "Plus, OpenAI has hit a rut",
+      "pubDate": "2026-12-04T11:30:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
+      "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
+      "summary": "Surges in share supply have historically dragged on the market.",
+      "pubDate": "2026-12-04T10:30:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
+      "link": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
+      "summary": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different—and far more willing to share those views when the stock underperforms.",
+      "pubDate": "2026-12-04T02:04:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
+      "link": "https://www.wsj.com/finance/medicare-for-all-is-a-ways-off-health-insurers-have-a-more-immediate-problem-7135b0aa?mod=rss_markets_main",
+      "summary": "The bigger risk for investors is a steady, bipartisan push to squeeze insurers.",
+      "pubDate": "2026-12-03T10:30:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Bipartisan Energy Bill Has Many Winners",
+      "link": "https://www.wsj.com/finance/investing/bipartisan-energy-bill-has-many-winners-87268541?mod=rss_markets_main",
+      "summary": "Easier permitting will benefit renewable energy and traditional energy infrastructure alike.",
+      "pubDate": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "The Bond Market Is Flashing a New Warning on AI",
+      "link": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+      "summary": "Seemingly calm credit markets are concealing underlying troubles.",
+      "pubDate": "2026-12-01T10:30:00.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+      "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "pubDate": "2026-12-04T18:11:59.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Little dollar threats, everywhere",
+      "link": "https://www.ft.com/content/d2306392-30dc-44fa-bdcf-1968484b0249",
+      "summary": "The biggest challenge to the dollar may be direct connections among domestic payment systems in other countries",
+      "pubDate": "2026-12-04T18:00:11.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Wall Street stocks fall after new AI fears spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "summary": "Two-year Treasuries rally following weak US payrolls data",
+      "pubDate": "2026-12-04T17:33:08.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "How I defeated Lord Vol-demort in November",
+      "link": "https://www.ft.com/content/13385607-f507-4ccb-b8dc-66bb5190fd19?syn-25a6b1a6=1",
+      "summary": "For equities, it was one of the most volatile months in half a decade",
+      "pubDate": "2026-12-04T12:00:03.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anthropic to join Nasdaq 100 on December 21",
+      "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+      "summary": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
+      "pubDate": "2026-12-04T08:03:12.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Indonesia and MSCI",
+      "link": "https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c?syn-25a6b1a6=1",
+      "summary": "Is the cart going before the horse?",
+      "pubDate": "2026-12-04T06:30:03.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gold Fields goes against the commodity M&A rule book",
+      "link": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1",
+      "summary": "South African miner improves its bid for Northern Star by offering a dollop of cash, but it is unlikely to be the final word in the saga",
+      "pubDate": "2026-12-04T05:00:13.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Gold has taken a turn for the weird",
+      "link": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
+      "summary": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way",
+      "pubDate": "2026-12-04T05:00:13.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
+      "link": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
+      "summary": "TeraWulf’s bond offering will cover cost of building Kentucky facility",
+      "pubDate": "2026-12-04T04:00:32.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Warren Buffett: Great guy or PR genius?",
+      "link": "https://www.ft.com/content/0d49efac-756e-455a-a6cc-fa7eaa71932f?syn-25a6b1a6=1",
+      "summary": "How important was integrity, or the appearance of it, to Berkshire Hathaway’s success?",
+      "pubDate": "2026-12-03T21:00:00.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "The Liquidity Crunch Comes for the AI Trade",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/the-liquidity-crunch-comes-for-the-ai-trade",
+      "summary": "A bad sign in the credit market.",
+      "pubDate": "2026-12-04T19:30:01.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/bunge-plans-to-exit-sugar-trading-after-prolonged-market-slump",
+      "summary": "Bunge Global SA is winding down its sugar-trading business, as the US agribusiness giant moves away from a commodity that has weighed on earnings amid weak prices and sluggish demand.",
+      "pubDate": "2026-12-04T19:14:02.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "summary": "US stocks tumbled as weaker-than-expected employment data and heightened jitters over the artificial-intelligence trade dented hopes that equities would rally into year-end after weeks of turbulence.",
+      "pubDate": "2026-12-03T22:25:57.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Bitcoin Drops Below $50,000 on AI-Driven Encryption Fears",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "summary": "Bitcoin fell below a key $50,000 support threshold, deepening a selloff that has wiped out most of the gains made since Wall Street opened the cryptocurrency market to a new generation of investors.",
+      "pubDate": "2026-12-04T18:03:45.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Copper Retreats as AI Jitters, Weak US Jobs Data Hit Markets",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
+      "summary": "Copper fell for the first time in four days as a selloff in technology stocks and unexpectedly weak US employment data weighed on investor sentiment, overshadowing signs of tight physical supplies in China.",
+      "pubDate": "2026-12-04T03:38:41.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
+      "summary": "Short covering and mechanical position shuffling have contributed to the stock market’s quick rebound. Now investors are wondering if the rally has anything more fundamental going for it.",
+      "pubDate": "2026-12-04T13:40:11.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "World Economic Forum Offers ECB’s Lagarde Role of Chair",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
+      "summary": "The World Economic Forum has offered the role of chairwoman to the former European Central Bank President Christine Lagarde as the Swiss think tank known for its annual Davos meeting looks to put the controversies surrounding the departure of founder and former chairman Klaus Sch",
+      "pubDate": "2026-12-04T17:49:09.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Lamborghini CEO: Why We’re Staying in Italy",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/lamborghini-ceo-why-we-re-staying-in-italy-video",
+      "summary": "Lamborghini CEO Stephan Winkelmann joins Bloomberg Open Interest to reveal why the Italian supercar maker refuses to shift production to America, how Trump-era tariffs and currency swings threaten profit margins, and why customers may not want an all-electric Lamborghini. Plus, a",
+      "pubDate": "2026-12-04T17:46:24.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "OpenAI and Nvidia Add to AI Worries Ahead of Negative Payrolls Print",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-surveillance-12-4-2026-video",
+      "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+      "pubDate": "2026-12-04T17:30:54.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "FTSE 100 Hits Record as Defensive Market Extends Outperformance",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
+      "summary": "The FTSE 100 hit a record high, surpassing the 11,000-point milestone, with the UK’s defensive market emerging as a safe haven bet at a time when global markets are unsettled by swings in artificial intelligence stocks.",
+      "pubDate": "2026-12-04T08:11:02.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Nvidia Stock Plummets on Report of 10-Q Delay. The Huang 2.0 Era Is Looking Chaotic.",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFsN3lhUTZaZl85LURtWVgxd3QyM2RXMTdjNTcwbU9hT1NqME96RWdrLXU4cVJLSVFlZ085QUdTSVpia04teGZyeDUxdHhiRzhLNFNNb1VfS01wajVCQlBZZWdKQWpQdVRMczFVNjl3TlFOeTNTQWdTby1rTF9ZTWRkSQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T15:21:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T16:46:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Micron Stock Falls as New Memory Rival Is Listing on the U.S. Market",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FSDc2S0pBZDE1dTNfZjF6TUVmaUVqUDVNdFVDRzliakZFTkhjUVZ0WEN5djRCNEUzOHhOazhSSFBNX1NxeW10RGxtRnQ3X0JYSm1UYlFPUE0xZS1LelZLeEJVX2xER1NnMGxUbnZGaDdhdlRUaDUzNWZfTVlOTVU?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T17:21:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTZNanNLemQyclFaY2xJOXJCWFc5M2txYS11Z01EdzNjNWdQSG5iWFRaRWNlenFOWkVnbTl2cXRVRnUweEVmR1RickZKU041TzljWmZVRlUtX1V2NWRzM2NyeGJ1ZjFoSXBMSDVwVERFbDZfSGZNV1VqT0EySG5iM1hWUQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T17:38:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "GE Vernova Stock Drops as Analyst Cuts Price Target by More Than Half",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2V3YkdEb2FBQlUzZHlqMjVQc0tqbmxhMGQ1Q0ZoNks4ZjlKc1JDNWQ2U0NsNjBfTWVNaFZkQ29UVC1nR1NFUUpfeWttTEVUaDZaRHlSZmhYdWYxWnBaTHlEeE5XaXJtTUVXSE1DTU5tUEtTNGoxQ3NGZzktX184LXNEbTE2VjJEdEM4UnZrZGRKQWc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T16:13:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Tesla Annual Meeting 2026: No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94V0ZrT0dVTG5abFJWLWhJZ2R0YWo1S3RJR1BVcFl1RTdPemxxSk1rV0s5Y2dBV0F1YUhsOTQ3LTJjOWJvck1nUEJUd0ZKMG1HNFN4Qmw4T0JuejBoeFY3RWpjVk1CcXpKdU9wM2hiTjlGU09ndnhoZGtuaGg3NE0?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T21:48:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Why SpaceX Stockholders Won’t Like a Tesla Merger",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OSkpzQ3Zrd0ZkT05BdHU0aWl4TWYtRXRTeDRDNF8tWV9OcmZobVFQX3Zfbk1XdkVYMjhLeUtld0t5R09EVTNMT1k3TUVnR3BoNWt0Ri1Hc1NqNWozNXF1S0h2eXhiVWtpc2FzaXNkYWplQ092N2FsRWJpQy1ZUQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T17:59:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Bitcoin Is Pushed Near a ‘Death Cross’ Amid AI Security Fears",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBob29INzNFWnZQUml6X0YwUnNxNmtsMUdVOHdmLVYwR1ZHODN4aXByZV9ZOFpGcTBSWWhTQlNuZHNuSnhILU02MUhNTVZpRTJLemJnYmNYOEU5ZFFUV1VLUHBWdGRLQmxQS2k4Xy03aW0xaF9rN3d4bDBn?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T17:47:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPUzJnU0RvMVhTSi1EeGZ4WE5aVmdfQy1XX2U1Q3Z6M2FDSGozUlc4NVctVWVNc3pGcVlhQlFXcWVuM252RTNqUDBUSXJEN3VGRlZhdUF4ZDhBb2FFTC1GeEVBeE5VRl9FOTBQR1pHUXI3ZUk0ZmxZ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T19:06:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "SentinelOne Stock Pops on Renewed Cybersecurity Fears and Solid Earnings",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IYlhLRXhpSVBvemNtM0NsZVVXZkhyQVp5Q3RkUk1rTFNEV1V4aE4xODdRc2ExOTlOaFhROTkzbzRLbldDdVBYbmJjbm52MTBrN253M1NGa1gxZEFHUFMxSmdNS0FFajBkOVZrNUxPNzI5ck9UZlkwd25NbG5xXzg?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T16:28:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
+      "pubDate": "2026-12-04T19:30:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "pubDate": "2026-12-04T19:15:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Why has the stock market’s most famous predictor failed?",
+      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+      "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
+      "pubDate": "2026-12-04T18:35:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+      "pubDate": "2026-12-04T18:33:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+      "pubDate": "2026-12-04T18:30:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+      "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+      "summary": "Freedom Holding Corp.’s stock was falling by 30% and losing more than $3 billion in market cap as SEC alleges fraud against the company and its CEO.",
+      "pubDate": "2026-12-04T18:19:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+      "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+      "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+      "pubDate": "2026-12-04T18:16:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+      "pubDate": "2026-12-04T18:00:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "This hedge-fund manager says these two stocks could be the real AI play",
+      "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+      "summary": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
+      "pubDate": "2026-12-04T17:49:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
+      "link": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
+      "summary": "Cheniere Energy, Astera Labs and Atlassian are among the large eligible contenders.",
+      "pubDate": "2026-12-04T17:01:00.000Z"
+    }
+  ]
+}
