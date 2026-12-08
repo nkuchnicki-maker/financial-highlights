@@ -1,13 +1,13 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T00:16:18.806Z",
+  "generatedAt": "2026-12-08T22:11:26.379Z",
   "curated": [
     {
-      "source": "Financial Times",
-      "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
-      "link": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-      "summary": "Pablo Hernández de Cos stresses that the central bank’s fight against inflation must not be compromised by the financing needs of heavily indebted governments.",
-      "pubDate": "2026-12-07T16:20:11.000Z",
+      "source": "Bloomberg",
+      "title": "Stocks Stage Cautious Comeback as Nvidia Whipsaws: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+      "summary": "A renewed bout of tech volatility left traders unwilling to make big moves before the Federal Reserve decision, with stocks seeing mild gains.",
+      "pubDate": "2026-12-07T22:06:56.000Z",
       "tags": [
         "macro",
         "markets"
@@ -16,18 +16,42 @@
     },
     {
       "source": "WSJ",
-      "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
-      "summary": "Nasdaq drops; Nvidia slumps at start of another testing week",
-      "pubDate": "2026-12-07T10:08:32.000Z",
+      "title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
+      "summary": "Rocket company claws back yesterday's losses; Nasdaq stages tentative rebound",
+      "pubDate": "2026-12-08T09:48:43.000Z",
       "tags": [
         "markets"
       ],
-      "relevance": 6
+      "relevance": 5
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+      "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+      "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+      "pubDate": "2026-12-08T22:06:00.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 4
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Bond Traders Bet on Fed Hikes While Hedging Against a Pivot",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-08/traders-bet-on-fed-hikes-while-hedging-against-a-pivot-video",
+      "summary": "Bond traders who are locked into a Federal Reserve interest-rate increase on Wednesday are also buying protection in case policymakers are eventually forced to backtrack. Swaps currently indicate near certainty that central bankers will raise their target rate by a quarter-point ",
+      "pubDate": "2026-12-08T22:02:05.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 4
     },
     {
       "source": "WSJ",
-      "title": "Twitchy Trading Strategies Are Fueling Market Volatility",
+      "title": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
       "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
       "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
       "pubDate": "2026-12-08T00:00:00.000Z",
@@ -37,45 +61,23 @@
       "relevance": 4
     },
     {
-      "source": "Bloomberg",
-      "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
-      "summary": "Gold steadied as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve’s final policy meeting of the year.",
-      "pubDate": "2026-12-07T23:30:12.000Z",
+      "source": "MarketWatch",
+      "title": "Has inflation peaked? This bond giant says yes.",
+      "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+      "summary": "Pimco has made a bold contrarian call. Here’s what investors need to consider.",
+      "pubDate": "2026-12-08T21:56:00.000Z",
       "tags": [
         "macro",
         "markets"
       ],
-      "relevance": 4
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-leveraged-etfs-surge-on-retail-demand-fueling-swings",
-      "summary": "Assets in Taiwan’s leveraged exchange-traded funds have more than quadrupled this year on strong retail demand, raising the risk of heightened stock-market volatility.",
-      "pubDate": "2026-12-07T23:57:54.000Z",
-      "tags": [
-        "markets"
-      ],
-      "relevance": 3
-    },
-    {
-      "source": "MarketWatch",
-      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-      "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-      "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-      "pubDate": "2026-12-07T23:06:00.000Z",
-      "tags": [
-        "markets"
-      ],
       "relevance": 3
     },
     {
       "source": "Bloomberg",
-      "title": "Asian Stocks Drop on AI Trade Woes, Oil Declines: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
-      "summary": "Asian stocks fell for a third straight day as deepening turmoil at Nvidia Corp. further eroded confidence in the artificial intelligence trade.",
-      "pubDate": "2026-12-07T22:06:56.000Z",
+      "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback",
+      "summary": "Five Democratic state leaders want to delay Anthropic PBC’s inclusion in major stock indexes, citing the volatility following SpaceX’s debut as a warning of the risks mega-cap IPOs could pose to retirement savings and public employees’ investments.",
+      "pubDate": "2026-12-08T21:26:06.000Z",
       "tags": [
         "markets"
       ],
@@ -83,10 +85,10 @@
     },
     {
       "source": "MarketWatch",
-      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-      "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
-      "pubDate": "2026-12-07T21:30:00.000Z",
+      "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
+      "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+      "pubDate": "2026-12-08T20:40:00.000Z",
       "tags": [
         "markets"
       ],
@@ -94,10 +96,21 @@
     },
     {
       "source": "MarketWatch",
-      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-      "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-      "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
-      "pubDate": "2026-12-07T21:18:00.000Z",
+      "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
+      "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+      "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
+      "pubDate": "2026-12-08T19:43:00.000Z",
+      "tags": [
+        "macro"
+      ],
+      "relevance": 3
+    },
+    {
+      "source": "Financial Times",
+      "title": "US stock rebound fizzles as Nvidia falls further",
+      "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+      "summary": "Modest Wall Street moves follow latest bout of volatility for AI trade",
+      "pubDate": "2026-12-08T17:13:08.000Z",
       "tags": [
         "markets"
       ],
@@ -105,78 +118,78 @@
     },
     {
       "source": "Financial Times",
-      "title": "Ballooning AI debt could crowd out weak government borrowers, BIS warns",
-      "link": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af?syn-25a6b1a6=1",
-      "summary": "Basel-based body found small ‘shortlived’ rise in Treasury yields but says bond issuance will be higher in future",
-      "pubDate": "2026-12-07T12:51:54.000Z",
+      "title": "Oracle bonds are too big to flail",
+      "link": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
+      "summary": "Investors price this angel as fallen",
+      "pubDate": "2026-12-08T13:00:03.000Z",
       "tags": [
-        "macro",
+        "markets"
+      ],
+      "relevance": 3
+    },
+    {
+      "source": "Financial Times",
+      "title": "Singapore still ‘lukewarm’ on financing commodity trading after scandals",
+      "link": "https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1",
+      "summary": "Traders criticised the city-state’s financial ecosystem for remaining on the sidelines at a time of huge stress across energy and metals markets",
+      "pubDate": "2026-12-08T12:00:04.000Z",
+      "tags": [
         "markets"
       ],
       "relevance": 3
     },
     {
       "source": "WSJ",
-      "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
-      "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
-      "summary": "Surges in share supply have historically dragged on the market.",
-      "pubDate": "2026-12-04T10:30:00.000Z",
+      "title": "Markets Waver As Fed Decision Looms",
+      "link": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main",
+      "summary": "Plus, SpaceX rebounds and AutoZone hits a speed bump",
+      "pubDate": "2026-12-08T21:37:00.000Z",
       "tags": [
         "markets"
       ],
-      "relevance": 3
+      "relevance": 2
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
+      "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+      "summary": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+      "pubDate": "2026-12-08T21:26:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Financial Times",
+      "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
+      "link": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
+      "summary": "Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation",
+      "pubDate": "2026-12-08T21:21:53.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Financial Times",
+      "title": "Market Huangst",
+      "link": "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
+      "summary": "The Nvidia CEO’s comeback fails to calm jittery investors",
+      "pubDate": "2026-12-08T21:00:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
     },
     {
       "source": "Bloomberg",
-      "title": "Japan’s Economic Contraction Confirmed on Weak Net Exports",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports",
-      "summary": "Japan’s economy contracted at a faster pace in the third quarter than initially estimated, as net exports weighed on growth.",
-      "pubDate": "2026-12-07T23:56:50.000Z",
+      "title": "US Invites Oil Traders to Talk Boosting Mideast Energy Flows",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows",
+      "summary": "The US is inviting oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East even as shipping is under near-daily attack around the Strait of Hormuz.",
+      "pubDate": "2026-12-08T20:01:42.000Z",
       "tags": [
-        "macro"
-      ],
-      "relevance": 2
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-      "pubDate": "2026-12-07T21:45:00.000Z",
-      "tags": [
-        "markets"
-      ],
-      "relevance": 2
-    },
-    {
-      "source": "Financial Times",
-      "title": "Nvidia shares fall 6% after delay to quarterly report",
-      "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-      "summary": "Chipmaker’s declines put pressure on US tech stocks",
-      "pubDate": "2026-12-07T21:34:36.000Z",
-      "tags": [
-        "markets"
-      ],
-      "relevance": 2
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-      "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
-      "pubDate": "2026-12-07T21:11:00.000Z",
-      "tags": [
-        "markets"
-      ],
-      "relevance": 2
-    },
-    {
-      "source": "Financial Times",
-      "title": "Wall Street begins 23-hour trading",
-      "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
-      "summary": "Start of US stock exchange activity moves up to Asia morning",
-      "pubDate": "2026-12-07T11:22:45.000Z",
-      "tags": [
+        "macro",
         "markets"
       ],
       "relevance": 2
@@ -194,21 +207,10 @@
     },
     {
       "source": "Bloomberg",
-      "title": "Australia Sues China-Linked Rare Earth Firm Investors",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors",
-      "summary": "Australia is suing China-linked investors in its latest bid to force them to sell their stake in a rare earth miner Northern Minerals Ltd., a move the government says is to protect national security.",
-      "pubDate": "2026-12-07T23:35:22.000Z",
-      "tags": [
-        "markets"
-      ],
-      "relevance": 1
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Latest Oil Market News and Analysis for Dec. 8",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
-      "summary": "Oil dropped for a fourth day as resilient crude exports from the Persian Gulf outweighed escalating attacks on tankers.",
-      "pubDate": "2026-12-07T23:03:28.000Z",
+      "title": "Rio Tinto Plans $2.9 Billion Expansion of Giant Utah Copper Mine",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/rio-tinto-plans-2-9-billion-expansion-of-giant-utah-copper-mine",
+      "summary": "Rio Tinto Group plans to spend $2.9 billion expanding its Kennecott copper mine in Utah, a major investment in US production as demand for the industrial metal grows and the Trump administration pushes to secure domestic supplies.",
+      "pubDate": "2026-12-08T22:04:01.000Z",
       "tags": [
         "markets"
       ],
@@ -216,21 +218,21 @@
     },
     {
       "source": "Financial Times",
-      "title": "Tories promise stamp duty cut on shares and Isa shake-up",
-      "link": "https://www.ft.com/content/1aa9c0a7-a336-4332-8661-b290ff6da497?syn-25a6b1a6=1",
-      "summary": "Party leader Kemi Badenoch and shadow chancellor Andrew Griffith are trying to win back support in the City of London",
-      "pubDate": "2026-12-07T22:00:05.000Z",
+      "title": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
+      "link": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
+      "summary": "Fuel costs remain more than 25% above prewar levels as the nation struggles to contain inflation",
+      "pubDate": "2026-12-08T21:41:59.000Z",
       "tags": [
-        "markets"
+        "macro"
       ],
       "relevance": 1
     },
     {
-      "source": "WSJ",
-      "title": "SpaceX-Tesla Merger Fails to Launch",
-      "link": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main",
-      "summary": "Plus, Nvidia falls after delayed filing, and chip stocks keep declining.",
-      "pubDate": "2026-12-07T21:28:00.000Z",
+      "source": "Bloomberg",
+      "title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight",
+      "summary": "The Securities and Exchange Commission hit pause on a new rule that would let NYSE American kick struggling companies off its stock exchange faster after the rule faced a legal challenge.",
+      "pubDate": "2026-12-08T21:23:34.000Z",
       "tags": [
         "markets"
       ],
@@ -238,10 +240,43 @@
     },
     {
       "source": "MarketWatch",
-      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-      "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-      "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
-      "pubDate": "2026-12-07T21:24:00.000Z",
+      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+      "pubDate": "2026-12-08T19:56:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "WSJ",
+      "title": "Gold Can Glitter Again, but Be Careful What You Wish For",
+      "link": "https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b?mod=rss_markets_main",
+      "summary": "Plus, Tesla’s failure to launch",
+      "pubDate": "2026-12-08T11:27:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "WSJ",
+      "title": "Will Warsh Backstop the Market?",
+      "link": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec?mod=rss_markets_main",
+      "summary": "Plus, the job market’s November stumble, how math pays off, and has France found its Milei?",
+      "pubDate": "2026-12-08T10:52:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "WSJ",
+      "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
+      "link": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
+      "summary": "The investor loved brands, but today’s American consumer loves them less.",
+      "pubDate": "2026-12-08T10:30:00.000Z",
       "tags": [
         "markets"
       ],
@@ -249,7 +284,18 @@
     },
     {
       "source": "Barron's",
-      "title": "Oracle Has Lofty AI Ambitions but a Potential $120 Billion Problem Hanging Over the Stock",
+      "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwVkxmdlRDaWtteHlJci1mSmZoWWM0WkNlVWlQVG5yUEpZdzNXQ3g4VUwybEE2aHprVVhRZXBscTk3XzI1TW9BTlVVaElaM1FZMUxEbjFGVHAxRUpTZnFNUWZHZm94cUtwYjdKZFJBM0NLaS1aSUFDWQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-07T19:10:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "Barron's",
+      "title": "Oracle May Have a Potential $120 Billion Problem Hanging Over the Stock",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBObnVGNUV5c2dLREhKczVKcnhmNDVlSzI1WWVsc2dLdnVMTC1XZUNMODBMUDIxNllwd3gyVDNmRU5FZWV5c1psTFVreHdScWd6ZldRUzBad1FwbjMyam5SMFRDLUluR2RrV2stdVR5YUdVbzY3?oc=5",
       "summary": "",
       "pubDate": "2026-12-07T16:25:00.000Z",
@@ -271,65 +317,10 @@
     },
     {
       "source": "Barron's",
-      "title": "Why Government Contracts, Not Anthropic, Are the Real Catalyst for Quantum Stocks",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFVRVnNLNk9wRkVwc1gyZXFhVUxOSWFxa1RGWWVZd1hORUtqV0dVTVRORzl3d1pKQmpTczlNYVpvb0pLaTRoeFh5aTRpYjY5bWVmX1JVNDlycE50aXBJQW9pNHFuUnB6TjBkbEpFMGIwYzBQZVN2Qmx2R1RMWHJSMDhnYVp4dFpmNjRQQUhHSm5Gejg?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-07T15:42:00.000Z",
-      "tags": [
-        "markets"
-      ],
-      "relevance": 1
-    },
-    {
-      "source": "Barron's",
-      "title": "Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVZLM1ZCQjdQZVZWMkk4c2NzY2ZfMjItTzdQWjZBY01BbzVBY1pSdzNKWWFSb0ZPMTNVTTJSeXBNTTlSUjRjLUZ6WkpBbllQQWRMd1UxRUFCaXZBczdqdDczVG1NR3NhM2hXTnJaZkJWY01ISGpfQTBNTWNXbk5EYQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-07T15:42:00.000Z",
-      "tags": [
-        "markets"
-      ],
-      "relevance": 1
-    },
-    {
-      "source": "Barron's",
       "title": "Microsoft Stock Isn’t Nvidia But It’s in the Same Slump. Why It’s Still a Buy.",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5",
       "summary": "",
       "pubDate": "2026-12-07T15:32:00.000Z",
-      "tags": [
-        "markets"
-      ],
-      "relevance": 1
-    },
-    {
-      "source": "Financial Times",
-      "title": "Risks ahead in 2027",
-      "link": "https://www.ft.com/content/ec56949f-7365-47e0-bb84-e0f80b5d26d4?syn-25a6b1a6=1",
-      "summary": "From the labour market to shifting political winds, we are in a strange and dynamic environment",
-      "pubDate": "2026-12-07T14:00:08.000Z",
-      "tags": [
-        "markets"
-      ],
-      "relevance": 1
-    },
-    {
-      "source": "WSJ",
-      "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
-      "link": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
-      "summary": "Plus, bitcoin’s wild ride.",
-      "pubDate": "2026-12-07T11:22:00.000Z",
-      "tags": [
-        "markets"
-      ],
-      "relevance": 1
-    },
-    {
-      "source": "WSJ",
-      "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
-      "link": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
-      "summary": "Growing competition and sky-high valuations leave the industry’s biggest names little room for error.",
-      "pubDate": "2026-12-07T10:30:00.000Z",
       "tags": [
         "markets"
       ],
@@ -339,31 +330,52 @@
   "all": [
     {
       "source": "WSJ",
-      "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
-      "summary": "Nasdaq drops; Nvidia slumps at start of another testing week",
-      "pubDate": "2026-12-07T10:08:32.000Z"
+      "title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
+      "summary": "Rocket company claws back yesterday's losses; Nasdaq stages tentative rebound",
+      "pubDate": "2026-12-08T09:48:43.000Z"
     },
     {
       "source": "WSJ",
-      "title": "Twitchy Trading Strategies Are Fueling Market Volatility",
-      "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
-      "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
-      "pubDate": "2026-12-08T00:00:00.000Z"
+      "title": "Markets Waver As Fed Decision Looms",
+      "link": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main",
+      "summary": "Plus, SpaceX rebounds and AutoZone hits a speed bump",
+      "pubDate": "2026-12-08T21:37:00.000Z"
     },
     {
       "source": "WSJ",
       "title": "Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself",
       "link": "https://www.wsj.com/pro/bankruptcy/buyer-of-bankrupt-hospitals-lands-in-bankruptcy-itself-7256e0a1?mod=rss_markets_main",
       "summary": "American Healthcare Systems’ owner and CEO Michael Sarian has faced lawsuits alleging financial improprieties.",
-      "pubDate": "2026-12-07T21:42:00.000Z"
+      "pubDate": "2026-12-08T20:58:00.000Z"
     },
     {
       "source": "WSJ",
-      "title": "SpaceX-Tesla Merger Fails to Launch",
-      "link": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main",
-      "summary": "Plus, Nvidia falls after delayed filing, and chip stocks keep declining.",
-      "pubDate": "2026-12-07T21:28:00.000Z"
+      "title": "Gold Can Glitter Again, but Be Careful What You Wish For",
+      "link": "https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b?mod=rss_markets_main",
+      "summary": "Plus, Tesla’s failure to launch",
+      "pubDate": "2026-12-08T11:27:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Will Warsh Backstop the Market?",
+      "link": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec?mod=rss_markets_main",
+      "summary": "Plus, the job market’s November stumble, how math pays off, and has France found its Milei?",
+      "pubDate": "2026-12-08T10:52:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
+      "link": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
+      "summary": "The investor loved brands, but today’s American consumer loves them less.",
+      "pubDate": "2026-12-08T10:30:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
+      "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
+      "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
+      "pubDate": "2026-12-08T00:00:00.000Z"
     },
     {
       "source": "WSJ",
@@ -371,20 +383,6 @@
       "link": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
       "summary": "The failed merger leaves Elon Musk’s rocket company to finance a massive AI build-out alone.",
       "pubDate": "2026-12-07T18:13:00.000Z"
-    },
-    {
-      "source": "WSJ",
-      "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
-      "link": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
-      "summary": "An Indiana bank with nearly $6 billion in assets collapsed due to its heavy exposure to troubled loans on apartment buildings.",
-      "pubDate": "2026-12-07T16:04:00.000Z"
-    },
-    {
-      "source": "WSJ",
-      "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
-      "link": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
-      "summary": "Plus, bitcoin’s wild ride.",
-      "pubDate": "2026-12-07T11:22:00.000Z"
     },
     {
       "source": "WSJ",
@@ -401,158 +399,144 @@
       "pubDate": "2026-12-06T10:30:00.000Z"
     },
     {
-      "source": "WSJ",
-      "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
-      "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
-      "summary": "Surges in share supply have historically dragged on the market.",
-      "pubDate": "2026-12-04T10:30:00.000Z"
+      "source": "Financial Times",
+      "title": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
+      "link": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
+      "summary": "Fuel costs remain more than 25% above prewar levels as the nation struggles to contain inflation",
+      "pubDate": "2026-12-08T21:41:59.000Z"
     },
     {
       "source": "Financial Times",
-      "title": "The City must be freed to function",
-      "link": "https://www.ft.com/content/0f2d8ad1-d32e-43dc-a91d-e8649768edce?syn-25a6b1a6=1",
-      "summary": "Reasonable people can disagree on the shape and size of regulation, but it is difficult to deny that the system is not working",
-      "pubDate": "2026-12-07T22:00:05.000Z"
+      "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
+      "link": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
+      "summary": "Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation",
+      "pubDate": "2026-12-08T21:21:53.000Z"
     },
     {
       "source": "Financial Times",
-      "title": "Tories promise stamp duty cut on shares and Isa shake-up",
-      "link": "https://www.ft.com/content/1aa9c0a7-a336-4332-8661-b290ff6da497?syn-25a6b1a6=1",
-      "summary": "Party leader Kemi Badenoch and shadow chancellor Andrew Griffith are trying to win back support in the City of London",
-      "pubDate": "2026-12-07T22:00:05.000Z"
+      "title": "Market Huangst",
+      "link": "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
+      "summary": "The Nvidia CEO’s comeback fails to calm jittery investors",
+      "pubDate": "2026-12-08T21:00:00.000Z"
     },
     {
       "source": "Financial Times",
-      "title": "Nvidia shares fall 6% after delay to quarterly report",
-      "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-      "summary": "Chipmaker’s declines put pressure on US tech stocks",
-      "pubDate": "2026-12-07T21:34:36.000Z"
+      "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
+      "link": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
+      "summary": "Watchdogs told the bank it had not done enough to have punitive measures lifted",
+      "pubDate": "2026-12-08T19:25:06.000Z"
     },
     {
       "source": "Financial Times",
-      "title": "Lula needs to do much more to save the Brazilian Amazon",
-      "link": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607",
-      "summary": "He may have reversed some damage done by Bolsonaro but will need to act more aggressively to face down a hostile Congress",
-      "pubDate": "2026-12-07T17:24:10.000Z"
+      "title": "US stock rebound fizzles as Nvidia falls further",
+      "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+      "summary": "Modest Wall Street moves follow latest bout of volatility for AI trade",
+      "pubDate": "2026-12-08T17:13:08.000Z"
     },
     {
       "source": "Financial Times",
-      "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
-      "link": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-      "summary": "Pablo Hernández de Cos stresses that the central bank’s fight against inflation must not be compromised by the financing needs of heavily indebted governments.",
-      "pubDate": "2026-12-07T16:20:11.000Z"
+      "title": "US announces final rules opening up retirement funds to private equity",
+      "link": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
+      "summary": "Trump administration hands key victory to private capital industry, though rules fall short of sector’s initial hopes",
+      "pubDate": "2026-12-08T16:26:39.000Z"
     },
     {
       "source": "Financial Times",
-      "title": "Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’",
-      "link": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
-      "summary": "Chief executive Gary Nagle was unable to seal a combination with rival this year but says ‘underlying thesis’ for tie-up remains",
-      "pubDate": "2026-12-07T15:24:47.000Z"
+      "title": "Insurers’ clever dealings put US watchdogs on guard",
+      "link": "https://www.ft.com/content/e471ce12-2bb0-43f9-aeee-5b2509a45fd9?syn-25a6b1a6=1",
+      "summary": "There are signs that regulators, under growing pressure to grapple with complex financial engineering, are taking a harder line",
+      "pubDate": "2026-12-08T14:47:44.000Z"
     },
     {
       "source": "Financial Times",
-      "title": "Risks ahead in 2027",
-      "link": "https://www.ft.com/content/ec56949f-7365-47e0-bb84-e0f80b5d26d4?syn-25a6b1a6=1",
-      "summary": "From the labour market to shifting political winds, we are in a strange and dynamic environment",
-      "pubDate": "2026-12-07T14:00:08.000Z"
+      "title": "Oracle bonds are too big to flail",
+      "link": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
+      "summary": "Investors price this angel as fallen",
+      "pubDate": "2026-12-08T13:00:03.000Z"
     },
     {
       "source": "Financial Times",
-      "title": "Crypto companies accelerate plans to tackle AI security threat",
-      "link": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
-      "summary": "Coinbase, Binance and OKX step up move to post-quantum cryptography after NSA warning",
-      "pubDate": "2026-12-07T13:21:48.000Z"
+      "title": "AI is telling us the truth about cryptography",
+      "link": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
+      "summary": "The technology will show us vulnerabilities but also what is secure and how to build defences",
+      "pubDate": "2026-12-08T13:00:01.000Z"
     },
     {
       "source": "Financial Times",
-      "title": "Ballooning AI debt could crowd out weak government borrowers, BIS warns",
-      "link": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af?syn-25a6b1a6=1",
-      "summary": "Basel-based body found small ‘shortlived’ rise in Treasury yields but says bond issuance will be higher in future",
-      "pubDate": "2026-12-07T12:51:54.000Z"
-    },
-    {
-      "source": "Financial Times",
-      "title": "Wall Street begins 23-hour trading",
-      "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
-      "summary": "Start of US stock exchange activity moves up to Asia morning",
-      "pubDate": "2026-12-07T11:22:45.000Z"
+      "title": "Singapore still ‘lukewarm’ on financing commodity trading after scandals",
+      "link": "https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1",
+      "summary": "Traders criticised the city-state’s financial ecosystem for remaining on the sidelines at a time of huge stress across energy and metals markets",
+      "pubDate": "2026-12-08T12:00:04.000Z"
     },
     {
       "source": "Bloomberg",
-      "title": "Australia Sues China-Linked Rare Earth Firm Investors",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors",
-      "summary": "Australia is suing China-linked investors in its latest bid to force them to sell their stake in a rare earth miner Northern Minerals Ltd., a move the government says is to protect national security.",
-      "pubDate": "2026-12-07T23:35:22.000Z"
+      "title": "Rio Tinto Plans $2.9 Billion Expansion of Giant Utah Copper Mine",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/rio-tinto-plans-2-9-billion-expansion-of-giant-utah-copper-mine",
+      "summary": "Rio Tinto Group plans to spend $2.9 billion expanding its Kennecott copper mine in Utah, a major investment in US production as demand for the industrial metal grows and the Trump administration pushes to secure domestic supplies.",
+      "pubDate": "2026-12-08T22:04:01.000Z"
     },
     {
       "source": "Bloomberg",
-      "title": "Asian Stocks Drop on AI Trade Woes, Oil Declines: Markets Wrap",
+      "title": "Bond Traders Bet on Fed Hikes While Hedging Against a Pivot",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-08/traders-bet-on-fed-hikes-while-hedging-against-a-pivot-video",
+      "summary": "Bond traders who are locked into a Federal Reserve interest-rate increase on Wednesday are also buying protection in case policymakers are eventually forced to backtrack. Swaps currently indicate near certainty that central bankers will raise their target rate by a quarter-point ",
+      "pubDate": "2026-12-08T22:02:05.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Democratic Senators Back AOC's Run for Schumer’s Seat",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-08/democratic-senators-back-aoc-s-run-for-schumer-s-seat-video",
+      "summary": "New York Rep. Alexandria Ocasio-Cortez drew public support from Democratic senators after announcing she would run for retiring Sen. Chuck Schumer’s seat in 2028. (Source: Bloomberg)",
+      "pubDate": "2026-12-08T21:56:58.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Lululemon Trims Outlook, Turnaround May Take More Time",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video",
+      "summary": "Lululemon Athletica lowered its full-year outlook, with net revenue expected to be in a range of $10.26 billion to $10.36 billion in the current fiscal year. Bloomberg Intelligence's Poonam Goyal has more on \"Bloomberg The Close.\" (Source: Bloomberg)",
+      "pubDate": "2026-12-08T21:33:44.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "US Invites Oil Traders to Talk Boosting Mideast Energy Flows",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows",
+      "summary": "The US is inviting oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East even as shipping is under near-daily attack around the Strait of Hormuz.",
+      "pubDate": "2026-12-08T20:01:42.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Canadian Dollar Eyes Longest Quarterly Losing Run Since 1992",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/canadian-dollar-set-for-longest-quarterly-loss-streak-since-1992",
+      "summary": "The Canadian dollar is headed for its longest quarterly losing streak against the US dollar in 34 years as the artificial intelligence boom and bets on a hawkish Federal Reserve boost the greenback.",
+      "pubDate": "2026-12-08T16:28:05.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback",
+      "summary": "Five Democratic state leaders want to delay Anthropic PBC’s inclusion in major stock indexes, citing the volatility following SpaceX’s debut as a warning of the risks mega-cap IPOs could pose to retirement savings and public employees’ investments.",
+      "pubDate": "2026-12-08T21:26:06.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight",
+      "summary": "The Securities and Exchange Commission hit pause on a new rule that would let NYSE American kick struggling companies off its stock exchange faster after the rule faced a legal challenge.",
+      "pubDate": "2026-12-08T21:23:34.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Brazilian Assets Slump on Doubts Lula Plan Can Curb Budget Woes",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/brazilian-assets-slump-as-lula-s-fiscal-plan-disappoints",
+      "summary": "Brazilian assets slumped on Tuesday as a fiscal package unveiled by President Luiz Inácio Lula da Silva’s government was seen as insufficient to address the country’s mounting budget problems.",
+      "pubDate": "2026-12-08T13:57:30.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Stocks Stage Cautious Comeback as Nvidia Whipsaws: Markets Wrap",
       "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
-      "summary": "Asian stocks fell for a third straight day as deepening turmoil at Nvidia Corp. further eroded confidence in the artificial intelligence trade.",
+      "summary": "A renewed bout of tech volatility left traders unwilling to make big moves before the Federal Reserve decision, with stocks seeing mild gains.",
       "pubDate": "2026-12-07T22:06:56.000Z"
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/brighthouse-ends-talks-on-4-1-billion-sale-to-aquarian",
-      "summary": "Life insurer Brighthouse Financial Inc. said it’s ending talks to sell itself to Aquarian Holdings, walking away from a $4.1 billion deal that was first unveiled more than a year ago.",
-      "pubDate": "2026-12-07T06:45:03.000Z"
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Japan’s Economic Contraction Confirmed on Weak Net Exports",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports",
-      "summary": "Japan’s economy contracted at a faster pace in the third quarter than initially estimated, as net exports weighed on growth.",
-      "pubDate": "2026-12-07T23:56:50.000Z"
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Latest Oil Market News and Analysis for Dec. 8",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
-      "summary": "Oil dropped for a fourth day as resilient crude exports from the Persian Gulf outweighed escalating attacks on tankers.",
-      "pubDate": "2026-12-07T23:03:28.000Z"
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-leveraged-etfs-surge-on-retail-demand-fueling-swings",
-      "summary": "Assets in Taiwan’s leveraged exchange-traded funds have more than quadrupled this year on strong retail demand, raising the risk of heightened stock-market volatility.",
-      "pubDate": "2026-12-07T23:57:54.000Z"
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Lula’s Spending Curbs, Bank and Tech Taxes Disappoint Investors",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises",
-      "summary": "President Luiz Inácio Lula da Silva’s government proposed tighter limits on spending growth and higher taxes on banks and big tech companies in a fiscal package that left investors skeptical about its ability to rein in Brazil’s mounting debt.",
-      "pubDate": "2026-12-07T15:22:39.000Z"
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Northern Star Rejects Latest Takeover Offer From Gold Fields",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
-      "summary": "Australia’s biggest gold miner Northern Star Resources Ltd. has rejected a second takeover offer from Gold Fields Ltd., saying the sweetened cash portion was not sufficiently compelling.",
-      "pubDate": "2026-12-07T21:30:32.000Z"
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
-      "summary": "Gold steadied as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve’s final policy meeting of the year.",
-      "pubDate": "2026-12-07T23:30:12.000Z"
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Ecuador Traces Drugs to Containers of President's Family's Company",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/ecuador-finds-drugs-in-containers-owned-by-president-s-family-company",
-      "summary": "Authorities in Ecuador arrested members of a drug-trafficking group that allegedly infiltrated shipping containers belonging to Noboa Trading, part of the business conglomerate owned by family members of President Daniel Noboa.",
-      "pubDate": "2026-12-07T23:01:05.000Z"
-    },
-    {
-      "source": "Barron's",
-      "title": "Get Ready for the Natural-Gas Building Boom",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-07T10:55:00.000Z"
     },
     {
       "source": "Barron's",
@@ -563,17 +547,24 @@
     },
     {
       "source": "Barron's",
-      "title": "Oracle Has Lofty AI Ambitions but a Potential $120 Billion Problem Hanging Over the Stock",
+      "title": "Oracle May Have a Potential $120 Billion Problem Hanging Over the Stock",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBObnVGNUV5c2dLREhKczVKcnhmNDVlSzI1WWVsc2dLdnVMTC1XZUNMODBMUDIxNllwd3gyVDNmRU5FZWV5c1psTFVreHdScWd6ZldRUzBad1FwbjMyam5SMFRDLUluR2RrV2stdVR5YUdVbzY3?oc=5",
       "summary": "",
       "pubDate": "2026-12-07T16:25:00.000Z"
     },
     {
       "source": "Barron's",
-      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
+      "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwVkxmdlRDaWtteHlJci1mSmZoWWM0WkNlVWlQVG5yUEpZdzNXQ3g4VUwybEE2aHprVVhRZXBscTk3XzI1TW9BTlVVaElaM1FZMUxEbjFGVHAxRUpTZnFNUWZHZm94cUtwYjdKZFJBM0NLaS1aSUFDWQ?oc=5",
       "summary": "",
-      "pubDate": "2026-12-06T23:27:00.000Z"
+      "pubDate": "2026-12-07T19:10:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Get Ready for the Natural-Gas Building Boom",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-07T10:55:00.000Z"
     },
     {
       "source": "Barron's",
@@ -584,10 +575,10 @@
     },
     {
       "source": "Barron's",
-      "title": "Samsung Nears $15 Billion Modexus Deal, Says Report. It's Worrying for the AI Trade.",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PUzVwYXlHdkppQ3NOX3VURGltUmdFVUJOZWR5QnBwU25EaGRTTWF3TnRGTldhcWlzcWJnQ0NwaXdjVmdWTzVNN01ZLS1Ma1didHFvRjI0MzZHUmt3ZXFLYXdDdVMzMG9zd3AxLUkyM0NUVGR5WDZRdW05d28?oc=5",
+      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
       "summary": "",
-      "pubDate": "2026-12-07T15:44:00.000Z"
+      "pubDate": "2026-12-06T23:27:00.000Z"
     },
     {
       "source": "Barron's",
@@ -598,94 +589,94 @@
     },
     {
       "source": "Barron's",
-      "title": "Why Government Contracts, Not Anthropic, Are the Real Catalyst for Quantum Stocks",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFVRVnNLNk9wRkVwc1gyZXFhVUxOSWFxa1RGWWVZd1hORUtqV0dVTVRORzl3d1pKQmpTczlNYVpvb0pLaTRoeFh5aTRpYjY5bWVmX1JVNDlycE50aXBJQW9pNHFuUnB6TjBkbEpFMGIwYzBQZVN2Qmx2R1RMWHJSMDhnYVp4dFpmNjRQQUhHSm5Gejg?oc=5",
+      "title": "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVpHRlFDZnpweF9NSUlvWUNlQmg0Yk5sNk5adDZpdVJuQVA0SHliaTZNdk13WHlmY3VCYnE2S0hJMG9BWWtObEtJV2hsanE0Qk9RSXZ0TUlERTFDYWg5aXg0VXlaMElaaGpaZ2NWdTlTcEFycFJ3RWoxQVlJYW5BWlVoRQ?oc=5",
       "summary": "",
-      "pubDate": "2026-12-07T15:42:00.000Z"
+      "pubDate": "2026-12-06T18:07:00.000Z"
     },
     {
       "source": "Barron's",
-      "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwVkxmdlRDaWtteHlJci1mSmZoWWM0WkNlVWlQVG5yUEpZdzNXQ3g4VUwybEE2aHprVVhRZXBscTk3XzI1TW9BTlVVaElaM1FZMUxEbjFGVHAxRUpTZnFNUWZHZm94cUtwYjdKZFJBM0NLaS1aSUFDWQ?oc=5",
+      "title": "Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeG4wWGFCNS1pXzRBSHNCT1RsUmtjMDBza05BRGN5LXdNSmRnblA4ejU1NENkZ2RFUG1fOVRpRlZycHJGVmZkXzV4NlVGZ3VpVDYtODV4VV9nTWloX3M4aGtRektQRDYyYlVKcEVGNldYWHptT2Nield5RkN5dmlxQmJWWENSOWVoZ3NSM0V3?oc=5",
       "summary": "",
-      "pubDate": "2026-12-07T12:40:55.000Z"
+      "pubDate": "2026-12-06T19:15:00.000Z"
     },
     {
       "source": "Barron's",
-      "title": "Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVZLM1ZCQjdQZVZWMkk4c2NzY2ZfMjItTzdQWjZBY01BbzVBY1pSdzNKWWFSb0ZPMTNVTTJSeXBNTTlSUjRjLUZ6WkpBbllQQWRMd1UxRUFCaXZBczdqdDczVG1NR3NhM2hXTnJaZkJWY01ISGpfQTBNTWNXbk5EYQ?oc=5",
+      "title": "Samsung Nears $15 Billion Modexus Deal, Says Report. It's Worrying for the AI Trade.",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PUzVwYXlHdkppQ3NOX3VURGltUmdFVUJOZWR5QnBwU25EaGRTTWF3TnRGTldhcWlzcWJnQ0NwaXdjVmdWTzVNN01ZLS1Ma1didHFvRjI0MzZHUmt3ZXFLYXdDdVMzMG9zd3AxLUkyM0NUVGR5WDZRdW05d28?oc=5",
       "summary": "",
-      "pubDate": "2026-12-07T15:42:00.000Z"
+      "pubDate": "2026-12-07T15:44:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+      "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+      "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+      "pubDate": "2026-12-08T22:06:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Lululemon has gotten off to a tough start this holiday season",
+      "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+      "summary": "The yoga-wear maker trimmed its full-year forecast, citing  “softer sales trends during the Cyber Five period.”",
+      "pubDate": "2026-12-08T22:00:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Has inflation peaked? This bond giant says yes.",
+      "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+      "summary": "Pimco has made a bold contrarian call. Here’s what investors need to consider.",
+      "pubDate": "2026-12-08T21:56:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "pubDate": "2026-12-08T21:30:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
+      "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+      "summary": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+      "pubDate": "2026-12-08T21:26:00.000Z"
     },
     {
       "source": "MarketWatch",
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
       "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
       "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "pubDate": "2026-12-07T23:15:00.000Z"
+      "pubDate": "2026-12-08T21:15:00.000Z"
     },
     {
       "source": "MarketWatch",
-      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-      "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-      "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-      "pubDate": "2026-12-07T23:06:00.000Z"
+      "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
+      "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+      "pubDate": "2026-12-08T20:40:00.000Z"
     },
     {
       "source": "MarketWatch",
-      "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-      "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-      "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
-      "pubDate": "2026-12-07T21:51:00.000Z"
+      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+      "pubDate": "2026-12-08T19:56:00.000Z"
     },
     {
       "source": "MarketWatch",
-      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-      "pubDate": "2026-12-07T21:45:00.000Z"
+      "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
+      "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+      "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
+      "pubDate": "2026-12-08T19:43:00.000Z"
     },
     {
       "source": "MarketWatch",
-      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-      "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
-      "pubDate": "2026-12-07T21:30:00.000Z"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
-      "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-      "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
-      "pubDate": "2026-12-07T21:27:00.000Z"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-      "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-      "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
-      "pubDate": "2026-12-07T21:24:00.000Z"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
-      "pubDate": "2026-12-07T21:20:00.000Z"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-      "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-      "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
-      "pubDate": "2026-12-07T21:18:00.000Z"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-      "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
-      "pubDate": "2026-12-07T21:11:00.000Z"
+      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+      "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+      "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+      "pubDate": "2026-12-08T19:12:00.000Z"
     }
   ]
 }
