@@ -1,0 +1,674 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T01:14:53.479Z",
+  "curated": [
+    {
+      "source": "Bloomberg",
+      "title": "Stocks Rise as Fed Seen Less Hawkish, Nvidia Gains: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "summary": "Stocks advanced alongside bonds as Federal Reserve Chair Kevin Warsh’s comments following an expected interest-rate increase fueled optimism that inflation can be brought under control without substantial further tightening. Technology shares climbed.",
+      "pubDate": "2026-12-09T23:05:36.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 9
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+      "summary": "Gold held a gain, supported by a retreat in Treasury yields, as investors weighed the Federal Reserve’s signals for more interest-rate hikes against less hawkish comments by its chairman.",
+      "pubDate": "2026-12-09T23:33:11.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 7
+    },
+    {
+      "source": "WSJ",
+      "title": "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike",
+      "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+      "summary": "Stocks pare losses as investors turn focus to central bank's plans for 2027",
+      "pubDate": "2026-12-09T10:11:52.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 7
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Malaysia Bonds Become Fund Favorite on Low Volatility, Growth",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/malaysia-bonds-become-fund-favorite-on-low-volatility-growth",
+      "summary": "Malaysian government bonds are drawing investor interest because of their low volatility, relatively attractive yields and the country’s improving economic fundamentals, money managers say.",
+      "pubDate": "2026-12-10T00:00:00.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 6
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say",
+      "summary": "A less hawkish tone adopted by Federal Reserve Chair Kevin Warsh after the central bank raised its policy rate as expected removes a key risk for markets and could be favorable for Asian assets, according to market watchers.",
+      "pubDate": "2026-12-09T23:33:29.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 5
+    },
+    {
+      "source": "MarketWatch",
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+      "pubDate": "2026-12-09T22:27:00.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 4
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
+      "link": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
+      "summary": "Historically, more than 100% of the S&P 500’s return has been produced overnight",
+      "pubDate": "2026-12-09T22:27:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 4
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+      "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+      "pubDate": "2026-12-10T01:05:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 3
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
+      "summary": "The Hong Kong Monetary Authority raised its key interest rate on Thursday, following the US Federal Reserve’s decision to tighten policy to tackle inflationary pressures.",
+      "pubDate": "2026-12-09T23:48:38.000Z",
+      "tags": [
+        "macro"
+      ],
+      "relevance": 3
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Pictet Wealth Bullish on Japan Bonds for First Time in a Decade",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/pictet-wealth-bullish-on-japan-bonds-for-first-time-in-a-decade",
+      "summary": "Pictet Wealth Management has turned overweight on Japanese government bonds for the first time in at least a decade, betting that interest-rate hikes and authorities’ determination to defend the yen will bolster returns.",
+      "pubDate": "2026-12-09T23:46:58.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 3
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+      "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+      "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+      "pubDate": "2026-12-10T01:03:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Barron's",
+      "title": "Broadcom Earnings Deliver Modest Beat. Stock Rises Modestly in Turn.",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QT3V6TGdtbUU2WU9SVEJQTFB1R1RjX2FHZ0FfbDFkYmREUlJRdDNnck9IUThYSWFqV3JSU0cxNzNxZGhwN3QwbjZ4bF9qY25RdWhFeW5kWjduYklPZF9FdVBUR0VpQ05SWXhHUVRqOF9ieWtId1NENkZpbw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T22:56:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "WSJ",
+      "title": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
+      "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
+      "summary": "Major indexes claw back initial declines after Fed signals more rate hikes.",
+      "pubDate": "2026-12-09T22:33:00.000Z",
+      "tags": [
+        "macro",
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Barron's",
+      "title": "Bank of America CEO Brian Moynihan Faces Investor Pressure Over Lagging Stock Returns",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0NZU0Y1OXBXMFIwbkdjZUtLX0JEbFdFd2dGS1BrQ3ZFdzNVd2RHa2hGd1FJdnJwbmphaW53UDBDSFd2MGVfdXh2Xy13Y0thMEJra0VpUTI2YzA5MGxvOGloX2ZCS3RyaWwxTW91ZkFUekxSc0FhUUJ6cmU3aDIxOFk5TW5RWE5qX0hQMnFDRXJ1dw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T21:59:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "WSJ",
+      "title": "Fed Hikes Rates",
+      "link": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
+      "summary": "Plus, investors await Nvidia’s delayed quarterly filing and stocks have a mixed day.",
+      "pubDate": "2026-12-09T21:20:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Barron's",
+      "title": "Sell SpaceX Stock, Says Analyst, as Shares Are Headed to $100",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWME9pZDJXSGJtZXQ3VjhVbjdXMVVidWhqckVkbVhVdFRGcEtZWGNZNU5Dek1wZ0FKMEREM2hRTFVRY2lVTGRweVJkMnpnQmxOVmo4blRXM21RV25oM05GTzZvVWNyN09KcDdZ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T21:10:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Financial Times",
+      "title": "US stocks waver ahead of Fed decision",
+      "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+      "summary": "Major indices bounce between small gains and losses as investors await deadline for Nvidia’s delayed quarterly report",
+      "pubDate": "2026-12-09T17:22:42.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "Barron's",
+      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-06T23:27:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 2
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "pubDate": "2026-12-10T01:04:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+      "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+      "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
+      "pubDate": "2026-12-09T23:24:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "Barron's",
+      "title": "Adobe’s Outlook Left Wall Street Wanting More as AI Threat Grows",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBQTJIVUpCX1lWaWFyUjRZZmdKdVRxRmFVZG5GVXRyZ21fWkFMN2RSaVZGbmp3SDROdE95bnVYQ1NLMHNtaEhjTXAxZW9fYnN6YmM3SnFVUlVfOUQzLXpLTVprSmp6LXdvNk9ab19icnN4UGNYWEhV?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T21:42:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "Financial Times",
+      "title": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
+      "link": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
+      "summary": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
+      "pubDate": "2026-12-09T20:46:57.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "Barron's",
+      "title": "Micron Stock Is Soaring but the Buyback Party Hasn’t Even Begun",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjVzVDbndqQzYycFFxXzZyVXlMbE9PMm5VYUlXU0JIWmN0Y3N2ZjJ1Y2ZIaFI1Nmo2RkYyejBFZVhUeWt5QXRoXzF0cHUxS1lPNWhvVXlZTlZYcjJIRDF5eXNXRzdCRmNrWS1fanppdHBUemZUWGZNcTlKUQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T17:59:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "WSJ",
+      "title": "Apollo Elevates John Zito in CEO Succession Plan",
+      "link": "https://www.wsj.com/finance/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=rss_markets_main",
+      "summary": "The private-capital giant shuffled its leadership ranks and unveiled new stock awards for top executives.",
+      "pubDate": "2026-12-09T16:54:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "Financial Times",
+      "title": "Melrose in talks over £8.8bn private equity takeover",
+      "link": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+      "summary": "Shares in FTSE 100 aerospace company surge more than 20% after approach from Advent and Bain",
+      "pubDate": "2026-12-09T12:45:53.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
+      "link": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
+      "summary": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
+      "pubDate": "2026-12-09T10:53:45.000Z",
+      "tags": [
+        "macro"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "WSJ",
+      "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
+      "link": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
+      "summary": "The investor loved brands, but today’s American consumer loves them less.",
+      "pubDate": "2026-12-08T10:30:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    },
+    {
+      "source": "WSJ",
+      "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+      "link": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
+      "summary": "Growing competition and sky-high valuations leave the industry’s biggest names little room for error.",
+      "pubDate": "2026-12-07T10:30:00.000Z",
+      "tags": [
+        "markets"
+      ],
+      "relevance": 1
+    }
+  ],
+  "all": [
+    {
+      "source": "WSJ",
+      "title": "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike",
+      "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+      "summary": "Stocks pare losses as investors turn focus to central bank's plans for 2027",
+      "pubDate": "2026-12-09T10:11:52.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
+      "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
+      "summary": "Major indexes claw back initial declines after Fed signals more rate hikes.",
+      "pubDate": "2026-12-09T22:33:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "The WSJ Dollar Index Falls 0.10% to 99.33",
+      "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+      "summary": "The WSJ Dollar Index declined, and was down  two of the past three trading days.",
+      "pubDate": "2026-12-09T22:38:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Fed Hikes Rates",
+      "link": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
+      "summary": "Plus, investors await Nvidia’s delayed quarterly filing and stocks have a mixed day.",
+      "pubDate": "2026-12-09T21:20:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Apollo Elevates John Zito in CEO Succession Plan",
+      "link": "https://www.wsj.com/finance/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=rss_markets_main",
+      "summary": "The private-capital giant shuffled its leadership ranks and unveiled new stock awards for top executives.",
+      "pubDate": "2026-12-09T16:54:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "This Successful Index Is Due for Another Run",
+      "link": "https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87?mod=rss_markets_main",
+      "summary": "Plus, get set for a halfhearted Fed hike",
+      "pubDate": "2026-12-09T11:28:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+      "link": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+      "summary": "Whether the accounting firm can rely on the Nvidia CEO’s word could make or break his return to the company.",
+      "pubDate": "2026-12-09T01:00:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
+      "link": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
+      "summary": "The investor loved brands, but today’s American consumer loves them less.",
+      "pubDate": "2026-12-08T10:30:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Without Tesla, SpaceX Is on Its Own Dime",
+      "link": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
+      "summary": "The failed merger leaves Elon Musk’s rocket company to finance a massive AI build-out alone.",
+      "pubDate": "2026-12-07T18:13:00.000Z"
+    },
+    {
+      "source": "WSJ",
+      "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+      "link": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
+      "summary": "Growing competition and sky-high valuations leave the industry’s biggest names little room for error.",
+      "pubDate": "2026-12-07T10:30:00.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+      "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
+      "pubDate": "2026-12-09T23:56:21.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "PKF accounting firms in US and UK in advanced talks to merge",
+      "link": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
+      "summary": "Expected deal involving PKF O’Connor Davies and PKF Littlejohn highlights how private equity is reshaping the industry",
+      "pubDate": "2026-12-09T23:41:30.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
+      "link": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
+      "summary": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
+      "pubDate": "2026-12-09T20:46:57.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hargreaves Lansdown client data obtained in cyber attack",
+      "link": "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
+      "summary": "Investment platform says customers’ money and investments have not been compromised",
+      "pubDate": "2026-12-09T18:29:35.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "US stocks waver ahead of Fed decision",
+      "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+      "summary": "Major indices bounce between small gains and losses as investors await deadline for Nvidia’s delayed quarterly report",
+      "pubDate": "2026-12-09T17:22:42.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Apollo puts John Zito in pole position to succeed Marc Rowan as CEO",
+      "link": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1",
+      "summary": "Move comes with shake-up of executive pay structure using all-or-nothing milestones",
+      "pubDate": "2026-12-09T14:26:06.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Cinven tries a high-stakes way to beat the private equity cash drought",
+      "link": "https://www.ft.com/content/2268b715-b715-41a8-9d78-bce3e77811af?syn-25a6b1a6=1",
+      "summary": "Stake sale could signal confidence in firm’s long-term prospects, but if buyer only invests at a low valuation, it could have the reverse effect",
+      "pubDate": "2026-12-09T13:19:41.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Melrose in talks over £8.8bn private equity takeover",
+      "link": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+      "summary": "Shares in FTSE 100 aerospace company surge more than 20% after approach from Advent and Bain",
+      "pubDate": "2026-12-09T12:45:53.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
+      "link": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
+      "summary": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
+      "pubDate": "2026-12-09T10:53:45.000Z"
+    },
+    {
+      "source": "Financial Times",
+      "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
+      "link": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
+      "summary": "Exemptions will make city’s levy for fund managers one of lowest globally",
+      "pubDate": "2026-12-09T10:14:24.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Latest Oil Market News and Analysis for Dec. 10",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+      "summary": "Oil steadied in thin trading as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
+      "pubDate": "2026-12-09T23:02:18.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Stocks Rise as Fed Seen Less Hawkish, Nvidia Gains: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "summary": "Stocks advanced alongside bonds as Federal Reserve Chair Kevin Warsh’s comments following an expected interest-rate increase fueled optimism that inflation can be brought under control without substantial further tightening. Technology shares climbed.",
+      "pubDate": "2026-12-09T23:05:36.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Fidelity Fund Hunts Bargains in China, Indonesia to Beat Peers",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/fidelity-fund-hunts-bargains-in-china-indonesia-to-beat-peers",
+      "summary": "A top-performing fund manager at Fidelity International Ltd. is a big fan of China and Indonesia, taking a minority view that bets on trend-bucking businesses and good bargains in two of the world’s weakest markets.",
+      "pubDate": "2026-12-10T00:24:28.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say",
+      "summary": "A less hawkish tone adopted by Federal Reserve Chair Kevin Warsh after the central bank raised its policy rate as expected removes a key risk for markets and could be favorable for Asian assets, according to market watchers.",
+      "pubDate": "2026-12-09T23:33:29.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Mark Walter’s Delaware Life Downgraded by Fitch Amid DOJ Probe",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/mark-walter-s-delaware-life-downgraded-by-fitch-amid-doj-probe",
+      "summary": "Fitch Ratings cut financial-strength and credit ratings for Mark Walter’s biggest insurer, expressing concern about its ability to swiftly unwind lending to the billionaire’s other business interests and shore up internal oversight.",
+      "pubDate": "2026-12-10T00:03:59.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+      "summary": "Gold held a gain, supported by a retreat in Treasury yields, as investors weighed the Federal Reserve’s signals for more interest-rate hikes against less hawkish comments by its chairman.",
+      "pubDate": "2026-12-09T23:33:11.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Malaysia Bonds Become Fund Favorite on Low Volatility, Growth",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/malaysia-bonds-become-fund-favorite-on-low-volatility-growth",
+      "summary": "Malaysian government bonds are drawing investor interest because of their low volatility, relatively attractive yields and the country’s improving economic fundamentals, money managers say.",
+      "pubDate": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Japan Defense Stocks Set for 2027 Comeback on Takaichi Spending",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending",
+      "summary": "Japanese defense stocks are poised for a potential comeback in 2027 as Prime Minister Sanae Takaichi prepares to ramp up military spending, offering a fresh boost to orders and earnings for the country’s biggest weapons makers.",
+      "pubDate": "2026-12-09T23:50:00.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
+      "summary": "The Hong Kong Monetary Authority raised its key interest rate on Thursday, following the US Federal Reserve’s decision to tighten policy to tackle inflationary pressures.",
+      "pubDate": "2026-12-09T23:48:38.000Z"
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Pictet Wealth Bullish on Japan Bonds for First Time in a Decade",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/pictet-wealth-bullish-on-japan-bonds-for-first-time-in-a-decade",
+      "summary": "Pictet Wealth Management has turned overweight on Japanese government bonds for the first time in at least a decade, betting that interest-rate hikes and authorities’ determination to defend the yen will bolster returns.",
+      "pubDate": "2026-12-09T23:46:58.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Bank of America CEO Brian Moynihan Faces Investor Pressure Over Lagging Stock Returns",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0NZU0Y1OXBXMFIwbkdjZUtLX0JEbFdFd2dGS1BrQ3ZFdzNVd2RHa2hGd1FJdnJwbmphaW53UDBDSFd2MGVfdXh2Xy13Y0thMEJra0VpUTI2YzA5MGxvOGloX2ZCS3RyaWwxTW91ZkFUekxSc0FhUUJ6cmU3aDIxOFk5TW5RWE5qX0hQMnFDRXJ1dw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T21:59:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Sell SpaceX Stock, Says Analyst, as Shares Are Headed to $100",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWME9pZDJXSGJtZXQ3VjhVbjdXMVVidWhqckVkbVhVdFRGcEtZWGNZNU5Dek1wZ0FKMEREM2hRTFVRY2lVTGRweVJkMnpnQmxOVmo4blRXM21RV25oM05GTzZvVWNyN09KcDdZ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T21:10:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Adobe’s Outlook Left Wall Street Wanting More as AI Threat Grows",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBQTJIVUpCX1lWaWFyUjRZZmdKdVRxRmFVZG5GVXRyZ21fWkFMN2RSaVZGbmp3SDROdE95bnVYQ1NLMHNtaEhjTXAxZW9fYnN6YmM3SnFVUlVfOUQzLXpLTVprSmp6LXdvNk9ab19icnN4UGNYWEhV?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T21:42:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Nvidia’s 10-Q and Huang Baggage Are ‘Distractions,’ Why the Stock Will Still Double",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZkk3ZTQ1SkpPbERKdU1EeDE3cS1PN0VXenMxNHZLc19IZS1nWVRLNTcwdm5lRHpPWVZTZncxcGctajZBb0lXZFIwTFpIZmVLNFBPMldaUUItd1FDQ0xsTG9PQ1VGYXRTd2JEMG1sMWh4bnRuMG1od3E2emctZw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T17:45:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Micron Stock Is Soaring but the Buyback Party Hasn’t Even Begun",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjVzVDbndqQzYycFFxXzZyVXlMbE9PMm5VYUlXU0JIWmN0Y3N2ZjJ1Y2ZIaFI1Nmo2RkYyejBFZVhUeWt5QXRoXzF0cHUxS1lPNWhvVXlZTlZYcjJIRDF5eXNXRzdCRmNrWS1fanppdHBUemZUWGZNcTlKUQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T17:59:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Broadcom Earnings Deliver Modest Beat. Stock Rises Modestly in Turn.",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QT3V6TGdtbUU2WU9SVEJQTFB1R1RjX2FHZ0FfbDFkYmREUlJRdDNnck9IUThYSWFqV3JSU0cxNzNxZGhwN3QwbjZ4bF9qY25RdWhFeW5kWjduYklPZF9FdVBUR0VpQ05SWXhHUVRqOF9ieWtId1NENkZpbw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-09T22:56:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Microsoft Stock Isn’t Nvidia But It’s in the Same Slump. Why It’s Still a Buy.",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-07T15:32:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Oracle May Have a Potential $120 Billion Problem Hanging Over the Stock",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBObnVGNUV5c2dLREhKczVKcnhmNDVlSzI1WWVsc2dLdnVMTC1XZUNMODBMUDIxNllwd3gyVDNmRU5FZWV5c1psTFVreHdScWd6ZldRUzBad1FwbjMyam5SMFRDLUluR2RrV2stdVR5YUdVbzY3?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-07T16:25:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwVkxmdlRDaWtteHlJci1mSmZoWWM0WkNlVWlQVG5yUEpZdzNXQ3g4VUwybEE2aHprVVhRZXBscTk3XzI1TW9BTlVVaElaM1FZMUxEbjFGVHAxRUpTZnFNUWZHZm94cUtwYjdKZFJBM0NLaS1aSUFDWQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-07T19:10:00.000Z"
+    },
+    {
+      "source": "Barron's",
+      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-06T23:27:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+      "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+      "pubDate": "2026-12-10T01:05:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "pubDate": "2026-12-10T01:04:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+      "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+      "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+      "pubDate": "2026-12-10T01:03:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+      "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+      "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
+      "pubDate": "2026-12-09T23:24:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+      "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+      "pubDate": "2026-12-09T22:52:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+      "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+      "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+      "pubDate": "2026-12-09T22:38:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+      "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+      "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+      "pubDate": "2026-12-09T22:33:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+      "pubDate": "2026-12-09T22:27:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+      "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+      "summary": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
+      "pubDate": "2026-12-09T22:27:00.000Z"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
+      "link": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
+      "summary": "Historically, more than 100% of the S&P 500’s return has been produced overnight",
+      "pubDate": "2026-12-09T22:27:00.000Z"
+    }
+  ]
+}
