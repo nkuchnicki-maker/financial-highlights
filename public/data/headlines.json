@@ -1,48 +1,62 @@
 {
-  "generatedAt": "2026-12-10T01:14:53.479Z",
+  "generatedAt": "2026-12-11T04:04:52.690Z",
   "sources": {
     "WSJ": [
       {
         "source": "WSJ",
-        "title": "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike",
-        "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
-        "summary": "Stocks pare losses as investors turn focus to central bank's plans for 2027",
-        "pubDate": "2026-12-09T10:11:52.000Z"
+        "title": "Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike Expectations",
+        "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+        "summary": "Dow drops more than 1,500 points after November inflation report, AI financing woes add to worries",
+        "pubDate": "2026-12-10T09:58:08.000Z"
       },
       {
         "source": "WSJ",
-        "title": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
-        "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
-        "summary": "Major indexes claw back initial declines after Fed signals more rate hikes.",
-        "pubDate": "2026-12-09T22:33:00.000Z"
+        "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
+        "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
+        "summary": "The company could seek a valuation of around $15 billion or more.",
+        "pubDate": "2026-12-11T00:03:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "The WSJ Dollar Index Falls 0.10% to 99.33",
-        "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
-        "summary": "The WSJ Dollar Index declined, and was down  two of the past three trading days.",
-        "pubDate": "2026-12-09T22:38:00.000Z"
+        "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
+        "link": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
+        "summary": "Thursday’s inflation report reinforced bets that the central bank will keep fighting inflation through a series of interest-rate hikes, possibly overdoing it.",
+        "pubDate": "2026-12-10T21:58:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "Fed Hikes Rates",
-        "link": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
-        "summary": "Plus, investors await Nvidia’s delayed quarterly filing and stocks have a mixed day.",
-        "pubDate": "2026-12-09T21:20:00.000Z"
+        "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
+        "link": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main",
+        "summary": "Plus, inflation eases and stocks fall.",
+        "pubDate": "2026-12-10T21:21:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "Apollo Elevates John Zito in CEO Succession Plan",
-        "link": "https://www.wsj.com/finance/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=rss_markets_main",
-        "summary": "The private-capital giant shuffled its leadership ranks and unveiled new stock awards for top executives.",
-        "pubDate": "2026-12-09T16:54:00.000Z"
+        "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+        "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+        "summary": "Three Democratic-appointed governors questioned the rule, which will allow America’s banks to hold billions of dollars less in capital to protect against economic downturns.",
+        "pubDate": "2026-12-10T17:38:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "This Successful Index Is Due for Another Run",
-        "link": "https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87?mod=rss_markets_main",
-        "summary": "Plus, get set for a halfhearted Fed hike",
-        "pubDate": "2026-12-09T11:28:00.000Z"
+        "title": "See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper",
+        "link": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main",
+        "summary": "Designed by the firm of British architect Norman Foster, the tower is set to be the 2.0 version of the bank’s shiny new Manhattan headquarters.",
+        "pubDate": "2026-12-10T15:29:00.000Z"
+      },
+      {
+        "source": "WSJ",
+        "title": "A White Christmas Is the Last Thing Europe Needs",
+        "link": "https://www.wsj.com/finance/commodities-futures/a-white-christmas-is-the-last-thing-europe-needs-29c2496d?mod=rss_markets_main",
+        "summary": "Plus: Illicit oil tankers are emerging from the shadows, an invasive weed chokes Lake Austin, and can a sawmill save the Sierra Nevada?",
+        "pubDate": "2026-12-10T14:09:00.000Z"
+      },
+      {
+        "source": "WSJ",
+        "title": "AI Selloff Creates Opportunity in Uranium Stocks",
+        "link": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main",
+        "summary": "Plays on the nuclear fuel have fallen with tech stocks, even as long-term demand remains robust.",
+        "pubDate": "2026-12-10T10:30:00.000Z"
       },
       {
         "source": "WSJ",
@@ -57,187 +71,180 @@
         "link": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
         "summary": "The investor loved brands, but today’s American consumer loves them less.",
         "pubDate": "2026-12-08T10:30:00.000Z"
-      },
-      {
-        "source": "WSJ",
-        "title": "Without Tesla, SpaceX Is on Its Own Dime",
-        "link": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
-        "summary": "The failed merger leaves Elon Musk’s rocket company to finance a massive AI build-out alone.",
-        "pubDate": "2026-12-07T18:13:00.000Z"
-      },
-      {
-        "source": "WSJ",
-        "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
-        "link": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
-        "summary": "Growing competition and sky-high valuations leave the industry’s biggest names little room for error.",
-        "pubDate": "2026-12-07T10:30:00.000Z"
       }
     ],
     "Financial Times": [
       {
         "source": "Financial Times",
-        "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-        "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
-        "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
-        "pubDate": "2026-12-09T23:56:21.000Z"
+        "title": "Asian markets tumble on fears of further US rate rises",
+        "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+        "summary": "Falls follow sharp declines on Wall Street on Thursday, while yen also struggles",
+        "pubDate": "2026-12-11T03:19:09.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "PKF accounting firms in US and UK in advanced talks to merge",
-        "link": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
-        "summary": "Expected deal involving PKF O’Connor Davies and PKF Littlejohn highlights how private equity is reshaping the industry",
-        "pubDate": "2026-12-09T23:41:30.000Z"
+        "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+        "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+        "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
+        "pubDate": "2026-12-11T01:23:09.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
-        "link": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
-        "summary": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
-        "pubDate": "2026-12-09T20:46:57.000Z"
+        "title": "US regulators to scale back systemic risk designations for non-banks",
+        "link": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1",
+        "summary": "Trump administration to shift focus from individual institutions to risky practices across markets",
+        "pubDate": "2026-12-10T23:29:57.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Hargreaves Lansdown client data obtained in cyber attack",
-        "link": "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
-        "summary": "Investment platform says customers’ money and investments have not been compromised",
-        "pubDate": "2026-12-09T18:29:35.000Z"
+        "title": "Unhedged Live: Lessons from 2026",
+        "link": "https://www.ft.com/content/ef266edc-e234-4396-ab95-48f328b62d74?syn-25a6b1a6=1",
+        "summary": "What we got wrong in a year of Warsh, war and the AI trade",
+        "pubDate": "2026-12-10T21:00:00.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "US stocks waver ahead of Fed decision",
-        "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
-        "summary": "Major indices bounce between small gains and losses as investors await deadline for Nvidia’s delayed quarterly report",
-        "pubDate": "2026-12-09T17:22:42.000Z"
+        "title": "US regulator moves to ease Wall Street’s rules for record-keeping",
+        "link": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+        "summary": "Securities and Exchange Commission aims to unwind restrictions on messaging apps and other communications that led to fines",
+        "pubDate": "2026-12-10T19:32:47.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Apollo puts John Zito in pole position to succeed Marc Rowan as CEO",
-        "link": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1",
-        "summary": "Move comes with shake-up of executive pay structure using all-or-nothing milestones",
-        "pubDate": "2026-12-09T14:26:06.000Z"
+        "title": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
+        "link": "https://www.ft.com/content/8af6564e-9a66-47fb-a533-36185b43224b?syn-25a6b1a6=1",
+        "summary": "Latin American government sells Rmb4.5bn in debt as part of move by President Lula to deepen ties with top trading partner",
+        "pubDate": "2026-12-10T16:23:50.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Cinven tries a high-stakes way to beat the private equity cash drought",
-        "link": "https://www.ft.com/content/2268b715-b715-41a8-9d78-bce3e77811af?syn-25a6b1a6=1",
-        "summary": "Stake sale could signal confidence in firm’s long-term prospects, but if buyer only invests at a low valuation, it could have the reverse effect",
-        "pubDate": "2026-12-09T13:19:41.000Z"
+        "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+        "link": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+        "summary": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
+        "pubDate": "2026-12-10T15:24:23.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Melrose in talks over £8.8bn private equity takeover",
-        "link": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
-        "summary": "Shares in FTSE 100 aerospace company surge more than 20% after approach from Advent and Bain",
-        "pubDate": "2026-12-09T12:45:53.000Z"
+        "title": "Keeping up with the Kwarteng",
+        "link": "https://www.ft.com/content/93b5abd9-66db-4515-a4a5-657b0790e313",
+        "summary": "Stack BTC: The stacking is discontinued until morale improves",
+        "pubDate": "2026-12-10T14:15:03.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
-        "link": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
-        "summary": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
-        "pubDate": "2026-12-09T10:53:45.000Z"
+        "title": "Turkey holds interest rates after foreign reserves drop",
+        "link": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
+        "summary": "Decision marks third interruption to Turkish central bank’s rate-cutting cycle",
+        "pubDate": "2026-12-10T13:21:33.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
-        "link": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
-        "summary": "Exemptions will make city’s levy for fund managers one of lowest globally",
-        "pubDate": "2026-12-09T10:14:24.000Z"
+        "title": "Where Trump and Democrats could compromise on US energy policy",
+        "link": "https://www.ft.com/content/293169d2-7f91-4d49-b0d6-e1d0df39c964?syn-25a6b1a6=1",
+        "summary": "Ernest Moniz, former US energy secretary and Iran nuclear deal architect, discusses the implications of the midterm blue wave",
+        "pubDate": "2026-12-10T12:00:10.000Z"
       }
     ],
     "Bloomberg": [
       {
         "source": "Bloomberg",
-        "title": "Latest Oil Market News and Analysis for Dec. 10",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
-        "summary": "Oil steadied in thin trading as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
-        "pubDate": "2026-12-09T23:02:18.000Z"
+        "title": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand",
+        "summary": "Iron ore fell for a second day to touch a three-week low as weak steel output in China and slow winter restocking weighed on demand.",
+        "pubDate": "2026-12-11T03:38:32.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Stocks Rise as Fed Seen Less Hawkish, Nvidia Gains: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
-        "summary": "Stocks advanced alongside bonds as Federal Reserve Chair Kevin Warsh’s comments following an expected interest-rate increase fueled optimism that inflation can be brought under control without substantial further tightening. Technology shares climbed.",
-        "pubDate": "2026-12-09T23:05:36.000Z"
+        "title": "Gold Extends Drop as Stubborn US Inflation Fuels Rate-Hike Bets",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
+        "summary": "Gold extended a decline — after the biggest one-day drop since September — as sticky US inflation cemented expectations for more rate hikes by the Federal Reserve.",
+        "pubDate": "2026-12-10T23:35:47.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Fidelity Fund Hunts Bargains in China, Indonesia to Beat Peers",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-10/fidelity-fund-hunts-bargains-in-china-indonesia-to-beat-peers",
-        "summary": "A top-performing fund manager at Fidelity International Ltd. is a big fan of China and Indonesia, taking a minority view that bets on trend-bucking businesses and good bargains in two of the world’s weakest markets.",
-        "pubDate": "2026-12-10T00:24:28.000Z"
+        "title": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
+        "summary": "Emerging-market stocks slumped, driven by a selloff in technology shares, as signs that US borrowing costs may rise further deepened concerns over the massing funding needs of artificial intelligence projects.",
+        "pubDate": "2026-12-11T03:31:14.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say",
-        "summary": "A less hawkish tone adopted by Federal Reserve Chair Kevin Warsh after the central bank raised its policy rate as expected removes a key risk for markets and could be favorable for Asian assets, according to market watchers.",
-        "pubDate": "2026-12-09T23:33:29.000Z"
+        "title": "Israel’s Eisenkot Unseats Netanyahu After Narrow Vote",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video",
+        "summary": "Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s prime minister following a parliamentary vote that passed with 58 lawmakers in favor of Eisenkot’s government against 50 in opposition. Bloomberg's Jon Herskovitz has more. (Source: Bloomberg)",
+        "pubDate": "2026-12-11T03:29:57.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Mark Walter’s Delaware Life Downgraded by Fitch Amid DOJ Probe",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-10/mark-walter-s-delaware-life-downgraded-by-fitch-amid-doj-probe",
-        "summary": "Fitch Ratings cut financial-strength and credit ratings for Mark Walter’s biggest insurer, expressing concern about its ability to swiftly unwind lending to the billionaire’s other business interests and shore up internal oversight.",
-        "pubDate": "2026-12-10T00:03:59.000Z"
+        "title": "Sub-3% Debt Costs for Brazil, Fortescue Show Panda Bonds’ Appeal",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal",
+        "summary": "Brazil and Australian iron ore giant Fortescue Ltd. priced panda bonds this week with their lowest coupons in years, making them the latest issuers to seek out cheaper Chinese financing as dollar-denominated borrowing costs remain elevated.",
+        "pubDate": "2026-12-11T03:20:28.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
-        "summary": "Gold held a gain, supported by a retreat in Treasury yields, as investors weighed the Federal Reserve’s signals for more interest-rate hikes against less hawkish comments by its chairman.",
-        "pubDate": "2026-12-09T23:33:11.000Z"
+        "title": "China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
+        "summary": "China signaled a focus on risk prevention at the Communist Party’s top meeting on the economy, pledging greater efforts to improve employment and AI governance as it clings to a growth model centered around manufacturing and technology.",
+        "pubDate": "2026-12-10T10:19:38.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Malaysia Bonds Become Fund Favorite on Low Volatility, Growth",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-10/malaysia-bonds-become-fund-favorite-on-low-volatility-growth",
-        "summary": "Malaysian government bonds are drawing investor interest because of their low volatility, relatively attractive yields and the country’s improving economic fundamentals, money managers say.",
-        "pubDate": "2026-12-10T00:00:00.000Z"
+        "title": "AI Selloff Drags Asian Stocks Lower, Bonds Climb: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+        "summary": "Asian stocks tumbled as mounting concerns over the sustainability of the AI boom and prospects for further Federal Reserve tightening sparked a renewed selloff in technology shares. Bonds rallied on haven demand.",
+        "pubDate": "2026-12-10T22:22:23.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Japan Defense Stocks Set for 2027 Comeback on Takaichi Spending",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending",
-        "summary": "Japanese defense stocks are poised for a potential comeback in 2027 as Prime Minister Sanae Takaichi prepares to ramp up military spending, offering a fresh boost to orders and earnings for the country’s biggest weapons makers.",
-        "pubDate": "2026-12-09T23:50:00.000Z"
+        "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
+        "summary": "Asian stocks tumbled, led by technology-heavy markets in Taiwan and South Korea, on investor concerns over chip controls and financing for the artificial-intelligence buildout.",
+        "pubDate": "2026-12-11T02:54:55.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
-        "summary": "The Hong Kong Monetary Authority raised its key interest rate on Thursday, following the US Federal Reserve’s decision to tighten policy to tackle inflationary pressures.",
-        "pubDate": "2026-12-09T23:48:38.000Z"
+        "title": "Yen Intervention Seen as Less Effective Amid Dollar Strength",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/yen-intervention-seen-as-less-effective-amid-dollar-strength",
+        "summary": "As the yen weakens deeper into the 160-per-dollar range, raising the risk of Japanese government intervention, strategists warn that attempts to prop up the currency are less likely to succeed.",
+        "pubDate": "2026-12-11T02:45:24.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Pictet Wealth Bullish on Japan Bonds for First Time in a Decade",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/pictet-wealth-bullish-on-japan-bonds-for-first-time-in-a-decade",
-        "summary": "Pictet Wealth Management has turned overweight on Japanese government bonds for the first time in at least a decade, betting that interest-rate hikes and authorities’ determination to defend the yen will bolster returns.",
-        "pubDate": "2026-12-09T23:46:58.000Z"
+        "title": "China’s Bond Rally Set to Extend After Key Meeting, Analysts Say",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say",
+        "summary": "China’s government bonds are finding solid support to sustain a rally, as the Communist Party’s high-level meeting suggests scope for monetary easing next year, according to analysts.",
+        "pubDate": "2026-12-11T02:31:20.000Z"
       }
     ],
     "Barron's": [
       {
         "source": "Barron's",
+        "title": "The Bond Market Is on the Brink of Sending a Scary Economic Signal",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzdNWkZ0aW4tRUxHa1drVUpWVi1YNFUtcHhhd1kyWWxHOHExY0NhZjVsT1JhemI0aVVEZE92X0VBOTN5Y2RpOERUYUNFR1lVSDBCUmRQZGg5QmtWVTg0SS05cTZwVEg5ZVlHdjJTbkVzZl9KaDJLYXRzTmd2dXRUQlN0TzFNaUNjZFNhOTlyWDEyYTJ3ekliVkNjWW9kM3JLVGluMUMtUk10ZmZj?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-10T21:47:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "Why Nvidia Stock’s Jensen Huang Rally Has Faded",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-10T20:40:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "Cybersecurity Stock Craze Goes Global. Some Names to Watch.",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVpMYU9ESktOd2Znb1pLVEFob1NSMEJ4UHBTQWFPcDNWUHU5anQydUI0TnRUUkJXNDgzTjR6bTdHcVlsbUlwQnZxSGwxVXlHYzVhdHZrQlFHbnZNWExJZDQ1cmxVOWJUZjgyYXVGU0J4eXlGd2dYcFVIYlowdk9BNnowQQ?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-10T16:58:00.000Z"
+      },
+      {
+        "source": "Barron's",
         "title": "Bank of America CEO Brian Moynihan Faces Investor Pressure Over Lagging Stock Returns",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0NZU0Y1OXBXMFIwbkdjZUtLX0JEbFdFd2dGS1BrQ3ZFdzNVd2RHa2hGd1FJdnJwbmphaW53UDBDSFd2MGVfdXh2Xy13Y0thMEJra0VpUTI2YzA5MGxvOGloX2ZCS3RyaWwxTW91ZkFUekxSc0FhUUJ6cmU3aDIxOFk5TW5RWE5qX0hQMnFDRXJ1dw?oc=5",
         "summary": "",
-        "pubDate": "2026-12-09T21:59:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Sell SpaceX Stock, Says Analyst, as Shares Are Headed to $100",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWME9pZDJXSGJtZXQ3VjhVbjdXMVVidWhqckVkbVhVdFRGcEtZWGNZNU5Dek1wZ0FKMEREM2hRTFVRY2lVTGRweVJkMnpnQmxOVmo4blRXM21RV25oM05GTzZvVWNyN09KcDdZ?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-09T21:10:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Adobe’s Outlook Left Wall Street Wanting More as AI Threat Grows",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBQTJIVUpCX1lWaWFyUjRZZmdKdVRxRmFVZG5GVXRyZ21fWkFMN2RSaVZGbmp3SDROdE95bnVYQ1NLMHNtaEhjTXAxZW9fYnN6YmM3SnFVUlVfOUQzLXpLTVprSmp6LXdvNk9ab19icnN4UGNYWEhV?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-09T21:42:00.000Z"
+        "pubDate": "2026-12-09T22:59:46.000Z"
       },
       {
         "source": "Barron's",
@@ -248,117 +255,110 @@
       },
       {
         "source": "Barron's",
-        "title": "Micron Stock Is Soaring but the Buyback Party Hasn’t Even Begun",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjVzVDbndqQzYycFFxXzZyVXlMbE9PMm5VYUlXU0JIWmN0Y3N2ZjJ1Y2ZIaFI1Nmo2RkYyejBFZVhUeWt5QXRoXzF0cHUxS1lPNWhvVXlZTlZYcjJIRDF5eXNXRzdCRmNrWS1fanppdHBUemZUWGZNcTlKUQ?oc=5",
+        "title": "Buy Broadcom and 4 Other Chip Stocks for 2027, According to Citi",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeE54QTR2TjdiVzFjSWplUGxpYTlBZDBPbUhrUXM3a0JGcDNPVVNESEJLZmNTbC15UFlmYnJ3MjEtbTQ3dWhMRnlPLVNscHdRelFMMGl2NEtOZ1V5cXdCNlFaUVdqNGIwZkxsMF85bjdGMDNCVDF3bVNvSXRHYnJSS0JvZEtrZElBRWVvWA?oc=5",
         "summary": "",
-        "pubDate": "2026-12-09T17:59:00.000Z"
+        "pubDate": "2026-12-10T19:00:00.000Z"
       },
       {
         "source": "Barron's",
-        "title": "Broadcom Earnings Deliver Modest Beat. Stock Rises Modestly in Turn.",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QT3V6TGdtbUU2WU9SVEJQTFB1R1RjX2FHZ0FfbDFkYmREUlJRdDNnck9IUThYSWFqV3JSU0cxNzNxZGhwN3QwbjZ4bF9qY25RdWhFeW5kWjduYklPZF9FdVBUR0VpQ05SWXhHUVRqOF9ieWtId1NENkZpbw?oc=5",
+        "title": "Principal Financial Group, American Express Reporting Outages",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFJpR3RKZUZ2Z21MTzEtYmltUVUwS3FRc3dkV1VTTElhZF9KNTEyV08tYTZzSlFld2tXRmNkN2Q3RzdXVmlka3dvVGZrQm94bzlqS3Vkc2xsYk51UEFlQzZhSlUweXBhclcyZzV3d214ZUFBZkhsclJ2VkRVMU5sSXVYUjJyRUZBeERDcDRqYw?oc=5",
         "summary": "",
-        "pubDate": "2026-12-09T22:56:00.000Z"
+        "pubDate": "2026-12-10T23:03:00.000Z"
       },
       {
         "source": "Barron's",
-        "title": "Microsoft Stock Isn’t Nvidia But It’s in the Same Slump. Why It’s Still a Buy.",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5",
+        "title": "Boeing Layoffs Are Symptomatic of Its Issues. What Could Push the Stock Higher.",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42UVlYanJhZmxyaUNRRnY3Y0draktFUVQzc185MjY1SVVYUkxXbnNqX2ZzWURCeTBOTWFoNkdKUU5LeXVwWmk2ck1iQkZ2cHRUUFUwMlFXRTFlb3VTb1E5eWdQczJvc3dfdHl5MzZ3SlBJZ0doWUM5ZTBYb3g?oc=5",
         "summary": "",
-        "pubDate": "2026-12-07T15:32:00.000Z"
+        "pubDate": "2026-12-09T21:32:00.000Z"
       },
       {
         "source": "Barron's",
-        "title": "Oracle May Have a Potential $120 Billion Problem Hanging Over the Stock",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBObnVGNUV5c2dLREhKczVKcnhmNDVlSzI1WWVsc2dLdnVMTC1XZUNMODBMUDIxNllwd3gyVDNmRU5FZWV5c1psTFVreHdScWd6ZldRUzBad1FwbjMyam5SMFRDLUluR2RrV2stdVR5YUdVbzY3?oc=5",
+        "title": "Nvidia Stock: Hold Your Nose and Wait.",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUY0alhiSC1nZ29jTko3U0VUTmx4WjJvNlFtTHlEcktrSFZ0YllZa0hjYlJDZXVVNld6dzJLT2ZveTl0bjlBYkE4emxvNl9LNDNPWjZET3hQaGhVSk9EYVoxMUxsUWZVUnQzM3Q3WGE3SlVqY1duQURwYkFRb0s2ek5TUDM?oc=5",
         "summary": "",
-        "pubDate": "2026-12-07T16:25:00.000Z"
+        "pubDate": "2026-12-09T13:13:00.000Z"
       },
       {
         "source": "Barron's",
-        "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwVkxmdlRDaWtteHlJci1mSmZoWWM0WkNlVWlQVG5yUEpZdzNXQ3g4VUwybEE2aHprVVhRZXBscTk3XzI1TW9BTlVVaElaM1FZMUxEbjFGVHAxRUpTZnFNUWZHZm94cUtwYjdKZFJBM0NLaS1aSUFDWQ?oc=5",
+        "title": "The AI Sector Will Be Fine, Even If the Stock Market Falls, This Chips Expert Says",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObl8wNzNsLUZmWnNMdjZjTWR5Nl9ZQzN6MlNmR2V3bFByU1hMbTJoLVZpRVBUbV9uaVA5bUNVaGIydE1PR3E3QnZEdTgzSVhjS0pxYktDd0hSRDVSMk9Ndmtqd1AtS1dQeUFrSGszczQ5SlF4YWcxb3VXMHlCUnE4UHBjdk91R3FsQWNEb29Cb1RUVEE0Uk5wSjBNT3RUdF9vMkxGdXp2Z1dOWm1LZUF1MElNaGR1ZFpQVHU0OUN3?oc=5",
         "summary": "",
-        "pubDate": "2026-12-07T19:10:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-06T23:27:00.000Z"
+        "pubDate": "2026-12-10T10:00:00.000Z"
       }
     ],
     "MarketWatch": [
       {
         "source": "MarketWatch",
-        "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-        "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-        "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
-        "pubDate": "2026-12-10T01:05:00.000Z"
+        "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+        "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+        "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
+        "pubDate": "2026-12-11T00:16:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-        "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-        "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
-        "pubDate": "2026-12-10T01:04:00.000Z"
+        "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+        "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+        "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+        "pubDate": "2026-12-10T23:32:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-        "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-        "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
-        "pubDate": "2026-12-10T01:03:00.000Z"
+        "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+        "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+        "summary": "The Moneyist shares his five rules for downsizing.",
+        "pubDate": "2026-12-10T22:45:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-        "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-        "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
-        "pubDate": "2026-12-09T23:24:00.000Z"
+        "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+        "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+        "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+        "pubDate": "2026-12-10T22:41:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-        "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-        "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
-        "pubDate": "2026-12-09T22:52:00.000Z"
+        "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+        "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+        "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+        "pubDate": "2026-12-10T22:26:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
-        "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
-        "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
-        "pubDate": "2026-12-09T22:38:00.000Z"
+        "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+        "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+        "summary": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
+        "pubDate": "2026-12-10T22:25:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
-        "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-        "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
-        "pubDate": "2026-12-09T22:33:00.000Z"
+        "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+        "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+        "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+        "pubDate": "2026-12-10T22:15:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-        "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-        "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-        "pubDate": "2026-12-09T22:27:00.000Z"
+        "title": "These investors didn’t blink when their retirement accounts fell 30%",
+        "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+        "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+        "pubDate": "2026-12-10T22:13:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-        "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
-        "summary": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
-        "pubDate": "2026-12-09T22:27:00.000Z"
+        "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+        "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+        "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+        "pubDate": "2026-12-10T22:01:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
-        "link": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
-        "summary": "Historically, more than 100% of the S&P 500’s return has been produced overnight",
-        "pubDate": "2026-12-09T22:27:00.000Z"
+        "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+        "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+        "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+        "pubDate": "2026-12-10T21:39:00.000Z"
       }
     ]
   }
