@@ -1,34 +1,55 @@
 {
-  "generatedAt": "2026-12-17T17:01:55.032Z",
+  "generatedAt": "2026-12-18T16:35:35.743Z",
   "sources": {
     "WSJ": [
       {
         "source": "WSJ",
-        "title": "Stock Market Today: Nasdaq Jumps More Than 3% on Tech Optimism",
-        "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
-        "summary": "Dow, S&P 500 also rise after flurry of chip deals restore some optimism in the tech sector",
-        "pubDate": "2026-12-17T09:48:10.000Z"
+        "title": "Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide",
+        "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
+        "summary": "Memory and chip stocks under pressure",
+        "pubDate": "2026-12-18T09:49:04.000Z"
       },
       {
         "source": "WSJ",
-        "title": "Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video.",
-        "link": "https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main",
-        "summary": "At the $1.4 trillion asset manager, nobody says no when President Jon Gray casts them in a sports-themed holiday spectacle.",
-        "pubDate": "2026-12-17T13:00:00.000Z"
+        "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
+        "link": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main",
+        "summary": "Sharp swings are typical when investors try to make sense of the unpredictable.",
+        "pubDate": "2026-12-18T14:00:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "We’re Watching the Wrong Stock Market Target",
-        "link": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
-        "summary": "Plus, can Micron keep it going?",
-        "pubDate": "2026-12-17T11:16:00.000Z"
+        "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
+        "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
+        "summary": "Plus, the Santa Claus Rally came early",
+        "pubDate": "2026-12-18T11:43:00.000Z"
       },
       {
         "source": "WSJ",
-        "title": "The Search for Value in the Stock Market Has Become Really Weird",
-        "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
-        "summary": "This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth.",
-        "pubDate": "2026-12-17T10:30:00.000Z"
+        "title": "The Year That AI Tanked the Corporate Bond Market",
+        "link": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main",
+        "summary": "Analysts expect the torrent of AI bonds to intensify to over $400 billion next year, putting more pressure on big bond funds.",
+        "pubDate": "2026-12-18T10:30:00.000Z"
+      },
+      {
+        "source": "WSJ",
+        "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+        "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
+        "summary": "Subtle accounting tweaks over the past two years have made the difference between beats and misses.",
+        "pubDate": "2026-12-18T10:30:00.000Z"
+      },
+      {
+        "source": "WSJ",
+        "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
+        "link": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=rss_markets_main",
+        "summary": "Howard Lutnick’s former firm has transformed itself and boosted its revenue, but now faces congressional scrutiny.",
+        "pubDate": "2026-12-18T02:08:00.000Z"
+      },
+      {
+        "source": "WSJ",
+        "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+        "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=rss_markets_main",
+        "summary": "Ursula Andress’s $21 million fortune disappeared into a web of Swiss bank accounts, fine art and obscure African ventures.",
+        "pubDate": "2026-12-18T02:00:00.000Z"
       },
       {
         "source": "WSJ",
@@ -36,20 +57,6 @@
         "link": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
         "summary": "Inflation-protected securities are assuming prices come back in line with the Fed’s target.",
         "pubDate": "2026-12-17T10:30:00.000Z"
-      },
-      {
-        "source": "WSJ",
-        "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-        "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
-        "summary": "U.S. Attorney Jeanine Pirro in a new report details instances where banks allegedly cut off customers for political or religious reasons.",
-        "pubDate": "2026-12-16T22:49:00.000Z"
-      },
-      {
-        "source": "WSJ",
-        "title": "Tech Stocks Bounce Back",
-        "link": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
-        "summary": "Plus, Micron jumps and the dollar rally rolls on.",
-        "pubDate": "2026-12-16T21:13:00.000Z"
       },
       {
         "source": "WSJ",
@@ -64,173 +71,208 @@
         "link": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main",
         "summary": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago.",
         "pubDate": "2026-12-15T10:30:00.000Z"
-      },
-      {
-        "source": "WSJ",
-        "title": "2027 Will Be the Year of the Chip-Backed Bond",
-        "link": "https://www.wsj.com/finance/investing/2027-will-be-the-year-of-the-chip-backed-bond-4de4a291?mod=rss_markets_main",
-        "summary": "Shorter-term financing backed by chips could help the market adjust.",
-        "pubDate": "2026-12-14T10:30:00.000Z"
       }
     ],
     "Financial Times": [
       {
         "source": "Financial Times",
-        "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-        "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-        "summary": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
-        "pubDate": "2026-12-17T16:57:12.000Z"
+        "title": "US stocks extend gains after one-day surge",
+        "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+        "summary": "Wall Street reverses early losses to add to Thursday’s big rally",
+        "pubDate": "2026-12-18T16:30:05.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Is the market too bearish on oil?",
-        "link": "https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2?syn-25a6b1a6=1",
-        "summary": "Brent crude prices have fallen to a four-month low, but traders may be underestimating the potential for another supply shock",
-        "pubDate": "2026-12-17T12:00:02.000Z"
+        "title": "Wealth managers fail to beat ‘simple portfolio’ despite high fees",
+        "link": "https://www.ft.com/content/89e30b2e-b0bc-4c74-b493-c20d45ec110c?syn-25a6b1a6=1",
+        "summary": "Private client investors would have fared better by putting their money into a basket of 70 per cent global equities and 30 per cent cash, research finds",
+        "pubDate": "2026-12-18T13:00:10.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Europe’s monetary plumbing",
-        "link": "https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c?syn-25a6b1a6=1",
-        "summary": "Plus, the tightening US job market",
-        "pubDate": "2026-12-17T06:30:06.000Z"
+        "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
+        "link": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
+        "summary": "And it’s already causing some funding market stresses",
+        "pubDate": "2026-12-18T12:30:10.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Reliance and Repsol join forces to drill Venezuelan oil",
-        "link": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
-        "summary": "Indian-Spanish partnership comes as US pushes to revive production in South American country",
-        "pubDate": "2026-12-17T06:26:43.000Z"
+        "title": "Aluminium market squeeze hits manufacturers despite global surplus",
+        "link": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
+        "summary": "Industry executives say speculative traders have distorted the global pricing benchmark for the metal",
+        "pubDate": "2026-12-18T12:13:35.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "Miss the short sellers yet?",
-        "link": "https://www.ft.com/content/5c786d9a-fc8a-4a87-a435-9c8f8878bf3f",
-        "summary": "This could have been the year of the bear",
-        "pubDate": "2026-12-17T06:00:06.000Z"
+        "title": "What the G20 actually had to say about climate and clean energy",
+        "link": "https://www.ft.com/content/cdc489dc-eedb-47c5-a716-c49964cdc9a9?syn-25a6b1a6=1",
+        "summary": "World leaders staged a renewable power bragging contest at this week’s summit",
+        "pubDate": "2026-12-18T12:01:09.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
-        "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
-        "summary": "Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
-        "pubDate": "2026-12-17T05:00:16.000Z"
+        "title": "When it comes to stocks, ‘growth’ and ‘value’ are just labels",
+        "link": "https://www.ft.com/content/1861fc7f-8cfc-46c8-be58-108774c687ca",
+        "summary": "These investment styles are talked of as different schools — but this is nonsense",
+        "pubDate": "2026-12-18T12:00:11.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "BP just made itself a more attractive takeover target",
-        "link": "https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1",
-        "summary": "It may not quite have caught up with its rivals, but that’s hardly surprising given its past strategic blunders",
-        "pubDate": "2026-12-17T05:00:16.000Z"
+        "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+        "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+        "summary": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
+        "pubDate": "2026-12-18T09:38:35.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "The ghosts of corrections past",
-        "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
-        "summary": "If things get worse for stocks, the Fed won’t be able to save us",
-        "pubDate": "2026-12-17T05:00:16.000Z"
+        "title": "Bank of Japan raises rates to 31-year high",
+        "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+        "summary": "Quarter-point increase comes as Japanese inflation accelerates to its quickest pace in a year",
+        "pubDate": "2026-12-18T09:03:51.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
-        "link": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
-        "summary": "Investors led by the private capital giant say they were forced to sell their shares in Keter at a knockdown price",
-        "pubDate": "2026-12-17T05:00:09.000Z"
+        "title": "India’s Motel 6 owner Oyo goes public on third attempt",
+        "link": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1",
+        "summary": "Shares in parent company Prism surge in Mumbai after it raised $360mn in long-delayed listing",
+        "pubDate": "2026-12-18T07:17:16.000Z"
       },
       {
         "source": "Financial Times",
-        "title": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
-        "link": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
-        "summary": "Past deals involving the private equity group offer clues for easyJet’s executives on what to expect",
-        "pubDate": "2026-12-17T05:00:09.000Z"
+        "title": "Momentum vs volatility vs fundamentals",
+        "link": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
+        "summary": "Plus, the BoE’s real inflation target",
+        "pubDate": "2026-12-18T06:30:02.000Z"
       }
     ],
     "Bloomberg": [
       {
         "source": "Bloomberg",
-        "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
-        "summary": "US stocks extended gains, with the technology sector driving a second upbeat session as a spate of updates on various artificial-intelligence endeavors boosted sentiment.",
-        "pubDate": "2026-12-16T22:13:27.000Z"
+        "title": "Tech Drives Santa Rally in US Stocks as Rebound Powers Ahead",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+        "summary": "US equities were on track for a third day of gains, continuing a dramatic rebound following a weeks-long selloff.",
+        "pubDate": "2026-12-18T13:04:10.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "La sequía provocada por El Niño agrava la escasez de gas natural en Colombia",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-17/el-nino-lleva-al-limite-el-sistema-energetico-colombiano-video",
-        "summary": "Colombia importa cantidades récord de gas natural mientras El Niño reduce la generación hidroeléctrica. Algunas industrias ya están recortando su producción o recurriendo al carbón. (Source: Bloomberg)",
-        "pubDate": "2026-12-17T16:42:27.000Z"
+        "title": "Gold Slides as Investors Eye Dollar Rally, Monetary Tightening",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
+        "summary": "Gold declined as the dollar headed for an eighth consecutive weekly gain, with a global wave of monetary tightening weighing on precious metals.",
+        "pubDate": "2026-12-18T00:00:50.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Ukraine Central Bank Faces Growing Exodus After Governor Quits",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
-        "summary": "The exodus from the Ukrainian central bank gathered pace with a second board member likely to quit after the governor was forced out citing political pressure.",
-        "pubDate": "2026-12-17T13:00:36.000Z"
+        "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/central-banks-end-2026-wary-as-2027-risks-stack-up-video",
+        "summary": "Central banks around the world are heading into 2027 with a more difficult balancing act — how to contain stubborn inflation without inflicting unnecessary damage on their economies.\nRobert Kaplan, Vice Chairman at Goldman Sachs discusses the December Fed rate decision and outloo",
+        "pubDate": "2026-12-18T16:24:38.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Latest Oil Market News and Analysis for Dec. 17",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
-        "summary": "Oil edged higher as broader markets advanced and continued attacks in the Middle East threatened resilient flows out of the region.",
-        "pubDate": "2026-12-16T23:01:30.000Z"
+        "title": "US Stocks Extend Gains as Traders Look Past Micron",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/us-stocks-extend-gains-as-traders-look-past-micron-video",
+        "summary": "US stocks pushed higher for a third day as traders looked past Micron Technology Inc.’s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week.\nAoifinn Devitt, Managing Director: Global Wealth ",
+        "pubDate": "2026-12-18T16:18:10.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high",
-        "summary": "Foreign investors purchased a record amount of Canadian government bonds this year as Prime Minister Mark Carney ramps up public spending and seeks to attract global capital to finance the country’s investment ambitions.",
-        "pubDate": "2026-12-17T15:40:31.000Z"
+        "title": "Italian Utilities Fall as Meloni Moves to Regulate Hydro Prices",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/italian-utilities-fall-as-meloni-moves-to-regulate-hydro-prices",
+        "summary": "Italian utilities stocks fell Friday, after Prime Minister Giorgia Meloni’s government pushed ahead with a plan to regulate hydropower prices, seeking to curb energy bills.",
+        "pubDate": "2026-12-18T16:17:02.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB’s Books",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
-        "summary": "Brazil’s government will propose stripping liabilities linked to the collapse of Banco Master SA from Banco de Brasilia SA’s balance sheet in a bid to rescue the struggling lender without resorting to a federal takeover.",
-        "pubDate": "2026-12-17T15:25:00.000Z"
+        "title": "US Stocks Extend Gains as Traders Look Past Micron: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+        "summary": "US stocks pushed higher for a third day as traders looked past Micron Technology Inc.’s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week.",
+        "pubDate": "2026-12-17T22:19:55.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Bailey Says BOE 'Can't Rule Out' Rate Hikes in Future",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-17/bailey-says-boe-can-t-rule-out-rate-hikes-in-future-video",
-        "summary": "Bank of England Governor Andrew Bailey speaks about inflation and the outlook for interest rates following today's decision by the Monetary Policy Committee to leave rates unchanged at 4%. \"We can't rule out that we will have to raise interest rates,\" Bailey said in a pooled inte",
-        "pubDate": "2026-12-17T15:23:36.000Z"
+        "title": "Novo Wins Approval for Stronger Obesity Shot",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/novo-wins-approval-for-stronger-obesity-shot-video",
+        "summary": "Novo Nordisk has won US approval for its stronger next-generation weight-loss jab.\n\nAshleigh Furlong explains what it means for the rivalry with Mounjaro-maker Eli Lilly. (Source: Bloomberg)",
+        "pubDate": "2026-12-18T15:59:50.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
-        "summary": "Treasuries fell as a recovery in risk appetite lifted stocks and climbing oil prices rekindled inflation concerns.",
-        "pubDate": "2026-12-17T05:53:45.000Z"
+        "title": "New York or Nowhere CEO and Founder on Growth Strategy",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-17/new-york-or-nowhere-co-founder-on-growth-strategy-video",
+        "summary": "New York or Nowhere CEO and Founder Quincy Moore joined Bloomberg’s Romaine Bostick to discuss the company’s origin, collaborations with teams like the New York Knicks, and its plans for the future. (Corrects title of interviewee.) (Source: Bloomberg)",
+        "pubDate": "2026-12-17T22:11:03.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Struggling Wittenberg University Gets Bond Lifeline With Strings Attached",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/struggling-wittenberg-university-gets-bond-lifeline-with-strings-attached",
-        "summary": "Wittenberg University just got a lifeline, courtesy of the municipal-bond market.",
-        "pubDate": "2026-12-17T14:30:00.000Z"
+        "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels",
+        "summary": "The US Senate passed the farm bill that allows year-round, nationwide sales of higher-ethanol gasoline in a long-awaited victory for agricultural groups eager to boost demand for swelling corn supplies.",
+        "pubDate": "2026-12-18T15:50:10.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Julius Baer Settles With Staffer Who Alleged Iran, Russia Ties",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-17/julius-baer-settles-with-staffer-who-alleged-iran-russia-ties",
-        "summary": "Julius Baer Group Ltd. has settled a labor court lawsuit with a staffer who claimed he was dismissed after raising the alarm about alleged sanctions violations linked to the taking on of clients from Iran and Russia.",
-        "pubDate": "2026-12-17T14:18:24.000Z"
+        "title": "Latest Oil Market News and Analysis for Dec. 18",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+        "summary": "Oil held its biggest two-day gain in more than three months, as traders weighed resilient Gulf flows against attacks in the Middle East amid thin liquidity.",
+        "pubDate": "2026-12-17T23:01:58.000Z"
       }
     ],
     "Barron's": [
       {
         "source": "Barron's",
-        "title": "Micron Stock: Earnings Test and a Massive-Buyback Wild Card",
+        "title": "Microsoft Stock Is Morgan Stanley’s Top Software Pick for 2027 and It’s a Bold Choice",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX29mTTZKREtHbGt1ekFaRnhBeDFNbU1aZWc4SjNpVi1mWWRqNUJSSUU1UkZuemFFdThaSjNHRl9CejYwd3NOcVREWWhRQmk3d1YzbnFLSVVlVi1YbUVNczAtSVJHbVBFVTY1OXVKWjFscW9rSHN3Qkl2bFZPLUR6dE9XOEVfWVA5R0hqWko2TlpXeC1Q?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-17T15:13:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "Micron Stock Falls. Even Big Buybacks Aren’t Reassuring Wall Street.",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5",
         "summary": "",
-        "pubDate": "2026-12-17T13:07:00.000Z"
+        "pubDate": "2026-12-18T15:17:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "The Great AI Clampdown Is Coming in 2027",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUFEX3VzMFhLRWk3Z3ZEUlVFUkVDNEt6Rjh3NDR3LUV2eVhXa2c5TEs1MVNPR1ZSQzZUS3E1X1o4ZHdxam84TjNNQ3Eyc2lvTmJuTFM3OGgtMjR3Z2dMN3pGcDJQbDk0eVlBNHdrVlF0dW5JWmV3clJVMGtZTXp5RA?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-18T10:30:00.000Z"
       },
       {
         "source": "Barron's",
         "title": "Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5",
         "summary": "",
-        "pubDate": "2026-12-17T16:11:00.000Z"
+        "pubDate": "2026-12-17T13:55:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "3 Forces Are Driving Nvidia’s Rollercoaster Stock Moves— the Key One Is the Scariest",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQYW55cDU3Q0N6N0VoOEUyXy1wTTRHWEl0dXExemp1RHNNNXdqbnlLeFFyQlhKVUNFek9UMnBfd1J1WTd2ZzJNS1Y1bFhlMmRKV051eTRXX3laSGFqWnQxOGprNlJRUmVNajZWY09WSW9icmRuVXJOMXhWRQ?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-18T11:53:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "These 8 Closed-End Bond Funds Offer Juicy Yields and Trade at Steep Discounts",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0Y2LVktZFRIUU0tVFBrWXBLakZNVUZRQ09sZ2k3d0loUnNFZ1BadjhsMlhmU0JwdVA1UFpvb215R0lrTHlQTzI2ZEc3dFJLUVR6aDZHbDJDMEY3RWd2R1hjUzRnT0NMdWhJMFcySDc3dndjemRCdjRUY2xNOXlfNFk2ajQ2X0pEQkVEOFBlenpuUQ?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-18T10:45:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "Why Accenture’s Consulting Rebound Isn’t Lifting the Stock",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80RHNPUUlxcTNhb09PUXlhTWRiRTJNYWZWeWFIb3VFTmJpVTJabUt1cDAxX09BeDVMUHcyM3ZhR1ZFQThQQjZRWFhHOEhVRWFELUVLaW9Wbmwwc0YxUmFvRW1teFJxMWMyUDdQd296TUp4Nkg1OTVHSUtkSVM?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-17T15:42:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "2027 Stock Market Outlook: What History Says After a Flat Year in 2026",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSNUtBZVZqdDdaWmRFa1M1UUZjVDJGNVBQUEszR2RlSWxGWUJVWUxodktEOGw1NVZqYmdScDVVSkNHUVZHQTlEb25NeTd6bHlITUY5ZUVETkNOQWt0SjVpS2FhUFBXMDlVMmhQVWg3NS1DcEJNb0E?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-17T19:02:00.000Z"
       },
       {
         "source": "Barron's",
@@ -241,124 +283,82 @@
       },
       {
         "source": "Barron's",
-        "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UNmllMVNsZHdWMkRPNlp3MGVKeHNVRVM2Tk41Y0JVdWJ5Y1UzSU9XcS1PclhNRU54WHVRaV9xRTBMSW5zc3dhd1J1RlBNaHl4aDlkS1o3ZXZMUl8zeU1RTlNkX1A?oc=5",
+        "title": "Amazon Fights New York City Delivery Law Over Costs and Jobs",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTE4wUy1Tdmx2SlFCajg0Wk9qaEhwVmJ4czBGbmcwSmxUbmppR0V3NDIyQWhBLXlJTXpHNE9sZWhIWW1aSHlLemVwVnpkcXhvUVFfTEh3bndnZFhJTENmLUZfMnRZVkU0MlltTWJidUQyTlk4VVBRSXdTRVEtN2EzUA?oc=5",
         "summary": "",
-        "pubDate": "2026-12-16T21:33:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "We’re Pulling Our Nvidia Stock Pick. It’s Time to Take Losses and Move On.",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy1oaUFfZUxRYVN5VWxSNWtwY3l4bnltc2RsRWY4MWRZV1NRX016eEZ5V0NCWFVpdlAwVkpMcm54S21zbHM0YUdkUHJEdzVlaVBCdDYybDNrSklBc3pmMU4tb29IU2xqWUt3T2ZsRC1Fb1JRYTZIZzNmZDhHc2o1am00eHBEYVJtc3ZYSg?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-16T04:30:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "ASML Is at the Heart of the U.S.-China Chip War. Why the Stock Is a Winner Anyway.",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWdYTE5MMEZfV0JwUS1VdVltbG9UdEtnYjNORE1RREZaUVpmS3ZEZlo5YUxLcXJHZEF4NVBtQ0tHWjI3VzI1aUZCNF9rZVkzUmlBcDJtYVVuQ2UzcXJjRTZadjBkcFFkUjRPbU9IWkpVWWgzY1JTZDhlbmxvNFhZMzY2emo2bUx1dHhPMUpEMUc?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-17T10:15:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Grail’s FDA Win Comes With a Catch: Lower Prices and Slower Revenue Growth",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTjl1Snc3ZTlwTWcwOEc0VHUzOVpIallpNnNUZkRERkVPMkQ2ZmhpdDZia2dEeWJNMVJHWkJ4aU9wM1VWTlJPZG5KTjduQlhnai1nZUU5OWVnV29OdjA5QzI3akhFYWhFVDRKYkFOYURRRDJydGgwdDVCRkZhOW90eWhsWFRpRjA?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-15T19:51:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It.",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pY3NiZFNBSTJ4X1FaRmNIX0RWakxwck1vdER5akZOMnJaVGdwNTlOQVFfVnJVM0V4QjFwUVU0ZnZsUmtUMm1NY1l3TFRpM3hzWHdqTmhVT0VnYjVBR0ZVOVRhejJsNENNeGlPeURPVDBtbHlzV1dJOXNpak8?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-15T18:19:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Nvidia Stock Bounces Back—But Huang’s Battle for Survival Isn’t Over",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFFDSmk3Sm4yOHBBeEM2MzltbHhmLVFCR2x5TnU0eU9tSkNTV1VYZml5Ni15WUhwS3lnZXh2ck9tRm1DOTBvLXZnakhOLU9fa19TeEJ4MDVJUHIyUHFRWFJ0eW10VjRUamZ1QTZGX1pQZ2FPcE5aa29teU9QVkV6NjhyMG9KUlpfQXEzb1o3TXd5Zw?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-16T16:55:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Combs Dishes on Berkshire Hathaway. He Says Munger Ignored Musk and Won.",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZTNTMjNhY1VPX0Y4R1B6aUttSGxhMXNkVkRka0pKQi1LWXhDTXY4ZW1sbGVCWGxxbkdqcF9aYVFkcHJkTUxGT2NzRWpua3ljcDBVNHBlVDQ4YS1FQXFFdEh3S3NDNV82V2U5a3Nnb3NTelNjM0UyN2ZQaTRtNS1GS3dKMnQ1STB1QTZz?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-15T21:45:00.000Z"
+        "pubDate": "2026-12-18T10:49:00.000Z"
       }
     ],
     "MarketWatch": [
       {
         "source": "MarketWatch",
-        "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
-        "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
-        "summary": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.",
-        "pubDate": "2026-12-17T16:28:00.000Z"
+        "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+        "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+        "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+        "pubDate": "2026-12-18T16:03:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
-        "link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-        "summary": "The social-media platform has been ordered to pay the largest fine ever given under the European Union’s Digital Services Act.",
-        "pubDate": "2026-12-17T16:11:00.000Z"
+        "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+        "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+        "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+        "pubDate": "2026-12-18T15:51:00.000Z"
+      },
+      {
+        "source": "MarketWatch",
+        "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+        "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+        "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+        "pubDate": "2026-12-18T15:18:00.000Z"
       },
       {
         "source": "MarketWatch",
         "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
         "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
         "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
-        "pubDate": "2026-12-17T16:00:00.000Z"
+        "pubDate": "2026-12-18T15:17:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-        "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-        "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.",
-        "pubDate": "2026-12-17T15:57:00.000Z"
+        "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+        "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+        "summary": "“I cannot get my head around spending.”",
+        "pubDate": "2026-12-18T15:00:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-        "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-        "summary": "Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.",
-        "pubDate": "2026-12-17T15:47:00.000Z"
+        "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
+        "link": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
+        "summary": "“I’ve enjoyed not having to take required minimum distributions while still working.”",
+        "pubDate": "2026-12-18T15:00:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
-        "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-        "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
-        "pubDate": "2026-12-17T15:35:00.000Z"
+        "title": "Micron’s days of blowout earnings forecasts may be in the past",
+        "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+        "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+        "pubDate": "2026-12-18T14:32:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI",
-        "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-        "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
-        "pubDate": "2026-12-17T15:30:00.000Z"
+        "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+        "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+        "summary": "“He’s promised to pay me back in full by the end of March.”",
+        "pubDate": "2026-12-18T14:15:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-        "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-        "summary": "“My career was in finance, so I am savvier than many about money.”",
-        "pubDate": "2026-12-17T15:15:00.000Z"
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+        "pubDate": "2026-12-18T14:04:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-        "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-        "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-        "pubDate": "2026-12-17T15:10:00.000Z"
-      },
-      {
-        "source": "MarketWatch",
-        "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-        "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-        "summary": "It’s an early signal that the personalized vaccine may work in other types of cancer besides melanoma.",
-        "pubDate": "2026-12-17T15:08:00.000Z"
+        "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+        "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+        "summary": "Revenue drops again, with particular weakness in Greater China.",
+        "pubDate": "2026-12-18T14:03:00.000Z"
       }
     ]
   }
