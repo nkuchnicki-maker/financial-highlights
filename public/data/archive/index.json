@@ -1,6 +1,11 @@
 {
   "dates": [
     {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T17:30:49.516Z",
+      "curatedCount": 22
+    },
+    {
       "date": "2026-12-23",
       "generatedAt": "2026-12-23T17:42:00.210Z",
       "curatedCount": 28
