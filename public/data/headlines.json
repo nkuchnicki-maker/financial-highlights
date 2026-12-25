@@ -1,7 +1,28 @@
 {
-  "generatedAt": "2026-12-24T17:30:49.516Z",
+  "generatedAt": "2026-12-25T17:28:24.250Z",
   "sources": {
     "WSJ": [
+      {
+        "source": "WSJ",
+        "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+        "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+        "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
+        "pubDate": "2026-12-25T15:19:00.000Z"
+      },
+      {
+        "source": "WSJ",
+        "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+        "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+        "summary": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
+        "pubDate": "2026-12-25T10:30:00.000Z"
+      },
+      {
+        "source": "WSJ",
+        "title": "Trade Truce Helps Extend Stock Rally",
+        "link": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+        "summary": "Plus, Anthropic gains and yields stay high",
+        "pubDate": "2026-12-24T18:21:00.000Z"
+      },
       {
         "source": "WSJ",
         "title": "Four Charts That Defined Investing This Year",
@@ -22,27 +43,6 @@
         "link": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main",
         "summary": "Rich travelers have handed rare pricing power to the lesser-known owners of American hotels.",
         "pubDate": "2026-12-24T10:30:00.000Z"
-      },
-      {
-        "source": "WSJ",
-        "title": "Chip Stocks Swing On Trump Question",
-        "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-        "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
-        "pubDate": "2026-12-23T21:26:00.000Z"
-      },
-      {
-        "source": "WSJ",
-        "title": "Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets",
-        "link": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
-        "summary": "Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.",
-        "pubDate": "2026-12-23T13:50:00.000Z"
-      },
-      {
-        "source": "WSJ",
-        "title": "Great Investing Expectations Are Boosting America’s Economy",
-        "link": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main",
-        "summary": "Plus, chip export curbs spooked investors",
-        "pubDate": "2026-12-23T11:31:00.000Z"
       },
       {
         "source": "WSJ",
@@ -74,6 +74,27 @@
       }
     ],
     "Financial Times": [
+      {
+        "source": "Financial Times",
+        "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+        "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+        "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
+        "pubDate": "2026-12-25T14:00:08.000Z"
+      },
+      {
+        "source": "Financial Times",
+        "title": "Wine investors toast gains after three years in the red",
+        "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+        "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+        "pubDate": "2026-12-25T05:00:18.000Z"
+      },
+      {
+        "source": "Financial Times",
+        "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+        "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+        "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+        "pubDate": "2026-12-25T05:00:18.000Z"
+      },
       {
         "source": "Financial Times",
         "title": "Former BP boss lined up as chair of trading house Mercuria",
@@ -122,115 +143,87 @@
         "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
         "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
         "pubDate": "2026-12-24T05:00:18.000Z"
-      },
-      {
-        "source": "Financial Times",
-        "title": "The SpaceX moonshot | FT Film",
-        "link": "https://www.ft.com/video/8292ff92-5ed6-4f0d-8a86-1b91a4e5c805?syn-25a6b1a6=1",
-        "summary": "SpaceX's $1.8tn IPO: can Musk deliver?",
-        "pubDate": "2026-12-24T05:00:00.000Z"
-      },
-      {
-        "source": "Financial Times",
-        "title": "An FT podcast pick: Try Unhedged",
-        "link": "https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1",
-        "summary": "The Unhedged 2026 year-end quiz",
-        "pubDate": "2026-12-24T05:00:00.000Z"
-      },
-      {
-        "source": "Financial Times",
-        "title": "This year’s stock market winners are…",
-        "link": "https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1",
-        "summary": "We wrap up 2026 by looking at the stocks that thrived and the stocks that dived",
-        "pubDate": "2026-12-24T05:00:00.000Z"
       }
     ],
     "Bloomberg": [
       {
         "source": "Bloomberg",
-        "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-        "summary": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
-        "pubDate": "2026-12-24T13:04:22.000Z"
+        "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+        "summary": "Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.",
+        "pubDate": "2026-12-25T08:04:38.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
-        "summary": "Soybean futures were steady in pre-holiday trading as the market digested a six-month extension of the US-China trade truce.",
-        "pubDate": "2026-12-24T05:28:41.000Z"
+        "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+        "summary": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened?\n\nJavier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss ",
+        "pubDate": "2026-12-25T11:10:06.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Latest Oil Market News and Analysis for Dec. 24",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-        "summary": "Oil slipped slightly with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
-        "pubDate": "2026-12-23T23:10:41.000Z"
+        "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+        "summary": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
+        "pubDate": "2026-12-25T11:06:16.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
-        "summary": "The London Metal Exchange made a fourth intervention in the trading of aluminum as a protracted market squeeze continues to expose producers and traders to potential losses.",
-        "pubDate": "2026-12-24T15:18:18.000Z"
+        "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+        "summary": "Restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal on the Odd Lots podcast about how he sources beef for his restaurants around the world. (Source: Bloomberg)",
+        "pubDate": "2026-12-25T10:41:03.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "S&P 500 Climbs as Year-End Tech Recovery Rolls On: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-        "summary": "The S&P 500 is on track for its first back-to-back weekly gains since early September as a rebound in artificial intelligence stocks builds further in the run-up to Christmas.",
-        "pubDate": "2026-12-23T22:23:07.000Z"
+        "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+        "summary": "How is McDonald’s restaurant decor “brilliantly designed for fast food”?\n\nOn this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal about the science behind everything from color choices to furniture arrang",
+        "pubDate": "2026-12-25T10:26:54.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Stocks edge higher following US-China trade truce extension",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-        "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-        "pubDate": "2026-12-24T16:16:58.000Z"
+        "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
+        "summary": "Eleven Madison Park was featured in The World’s 50 Best Restaurants list in past years, but it was Shake Shack that kept the restaurant afloat years prior.\n\nOn this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe We",
+        "pubDate": "2026-12-25T10:20:18.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-        "summary": "Gold climbed as lower oil prices eased some inflation concerns, even as traders anticipated further Federal Reserve interest-rate hikes.",
-        "pubDate": "2026-12-24T00:06:52.000Z"
+        "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+        "summary": "A conversation with the founder of Union Square Hospitality Group.",
+        "pubDate": "2026-12-25T09:00:27.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
-        "summary": "Arthur Steinert, president of Chelsea Clock at Chelsea Holdings Group, said that there is still a market for the timepieces including with the US government and military and that it is still a 'premium American gift' even in the age of smartwatches and AI. Steinert said that Chel",
-        "pubDate": "2026-12-24T15:54:45.000Z"
+        "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
+        "link": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
+        "summary": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Indian fine-dining restaurant. He recounts the ups and downs of",
+        "pubDate": "2026-12-25T09:00:00.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
-        "summary": "On this episode of Stock Movers:\n\n- Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure (XIFR)for $11 per unit in cash. XPLR Infrastructure shares surged around 95% premarket after a brief trading halt.\n\n- SK Hynix (000600 KS) will commit 13.4t won ",
-        "pubDate": "2026-12-24T15:41:47.000Z"
+        "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+        "summary": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
+        "pubDate": "2026-12-25T05:08:12.000Z"
       },
       {
         "source": "Bloomberg",
-        "title": "National Sovereignty for Sale",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
-        "summary": "Citizenship by investment and the dream of “Monaco-Dubai of the Caribbean.”",
-        "pubDate": "2026-12-24T15:30:01.000Z"
+        "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+        "summary": "Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April.",
+        "pubDate": "2026-12-25T00:22:02.000Z"
       }
     ],
     "Barron's": [
       {
         "source": "Barron's",
-        "title": "MP Materials, USA Rare Earth Stocks Surge as China Weighs Rare-Earth Export Ban",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUIwdHRLNm5SZzRYZ2xZX0J5TlZMajNsSzBhWGZUUExpR0U1NEQwT3FQVnhOSll1Q1kzZ0dvdnR2LWJuNllucFJTbmhxS2hfN1RxbndPV0stbmZFWHRlTkVxUU5fQm5HZFdNaVJ1SE5ZQzgxS0JXa1BSeElIeTVzd1FaUHpmQjNob2pHS3N5N25MeDZ1N2Z4dg?oc=5",
+        "title": "How ChatGPT Is Helping Me Optimize (Almost) Everything.",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3pnQUgtNVJCZzNReHc1S1ZueXJwd2cwc0tnN1ZFck0xaDM2ekJYaDN1ZU5FQXQwdHZWN3RBZE5abjBuLUphT3MtVUdyeTdVT3phYVF6VW5zNW1GdHpIY2tvYXRlQ1J3ZkZaU0VNZXYxOTh0TXkyVFBqZnVJdkx6ZGZac2pYVEJwbFRLaWpZMVU1SlNxN25IUkIzMDdmb05ZTUY0eDBWZFJ1R2x2dUE?oc=5",
         "summary": "",
-        "pubDate": "2026-12-23T19:20:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "4 Reasons Why Nvidia’s Biggest Fan on Wall Street Cut His Stock Target",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-24T15:07:00.000Z"
+        "pubDate": "2026-12-24T10:15:00.000Z"
       },
       {
         "source": "Barron's",
@@ -241,45 +234,24 @@
       },
       {
         "source": "Barron's",
-        "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnV0VkdJNVU3dTFCNk9rcXd2NVRYLU81Y2pCdzVRWnZkNVVNVlhzUzhJTDRYSGNMTHFHbGtuTXJEaVJ2WXFZOEFYRENSWDdDMjBZMGpuUDNueUtkaG81V0kyVmdUTjJveWZGLUpyd3RqWlNaX05xTG41aEVWblpxNC12TFNpYUl0RXF6NTZCcU8tZlJLZms4VjdaQ201d0xlanZHa1BB?oc=5",
+        "title": "Social Security Is Finally Speaking Plain English. Bye-Bye, ‘Full Retirement Age.’",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcmFld0dfMURUNzhBdTRMVEtPNThmRXh4anpSSWR3a2c0ODRoRGxTNFFiN2VGalB2eWV3UmJWMGNMUEZrNTllbHhwX3J4OUEwMDBRRlZJLTZCX2FVa0JnUnh3LS1JdHNDbi1DeFQ3cW9Pcl9veldsbW90eFJQbzh5SXg3OTRXS0k?oc=5",
         "summary": "",
-        "pubDate": "2026-12-24T10:30:00.000Z"
+        "pubDate": "2026-12-23T18:07:00.000Z"
       },
       {
         "source": "Barron's",
-        "title": "Did the Santa Claus Rally Come Early—and Does That Mean Coal in January?",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMUFoeG8wVl9OTzhZemVRSFJJbnM5RWpJZ282Qm9uQnMyeHM4ejNZSVlTMmxxRWpNMnBiRTVKZnhkcFVzYzJiQjNoTVlWQjFBektYdnRxdVBzRjRtQlNXZkVoTGY0NGZMcFM3cVowbFlhZW84RndyTGhWWnJObEM5THdyYWt1SkpVdWZpR0xJaG1xSV9XNnU1MEhpMXpNUWNBTlhMWlk3N3M2VHFVM2RGNHhn?oc=5",
+        "title": "Apple Stock: 2027 Will Be a Product-Heavy Year",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSThXSlBKaENGdHNCek5xMlNESlJzTnZRVVQ1dFVDdU9scHkydHNlYmJBMzBOa1hFUFU5UlV6T0ZBZlF6cjBtNTRKc185OHZ6VkNCUjFmZEJvT1pCeE5Xd3hoM1hjNmZlS0RtMVctTTFRX3VlR0k0c0kzeHp6TllTZW04dw?oc=5",
         "summary": "",
-        "pubDate": "2026-12-24T10:45:00.000Z"
+        "pubDate": "2026-12-25T11:00:00.000Z"
       },
       {
         "source": "Barron's",
-        "title": "A Cyberattack Could Lock Americans Out of Their Financial Accounts. How to Prepare.",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTFBQYmdtX1lralVhRnNHSmlLU3hYdjQ2ZkdOcGJMRm8xeFBBWENmQllxYzEzMnhnT1BQbFpYdHY0VE5pZWFXbzI2cUcxcmpycnRvZmNKaVM5b0paRDd4alhNMTZNajlxNUhmSWRia0FnTENkRXh2MEN5Z01mRmZSdThzeU1TN1I4c0NTWHIyQllER0FHSFJLOUtyT0QwaG5ieWpfR3NEdnFuOEtOS0tfN2h3alpHUGp0WEpsS3VWc1ZWRno1LXJzLUlwSQ?oc=5",
+        "title": "12 Days of Christmas? 12 Stocks That Are Gifts for 2027.",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTdwbGNfSWVndkRKd004bG9ZNGRVdW9QRWNSTUEyZWFkeVlYSzZ2Y29DVWJyMDFWVDdyajN3QktuT3NzbVNrUjl4YkRQVmhRR1VSWl9rUEFra1g4TlN4UzhacUF2N2hScTdHSF9laDBBRk9NM2lyVUVJcTA0UHdTN093Zw?oc=5",
         "summary": "",
-        "pubDate": "2026-12-21T22:10:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "Nvidia Buybacks Could Be the Most Generous of All Time, Beating Apple",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MeGpfLWJNd3BKdklxbzh0U0lqZnBXMHNQa0hDM3BIN0FfUVpoay1zSmU4WFktdXZWaDVqZnhBeHR0YmE4X0VfLTZwd2VLQXhZR2c1amd3NGZnTzlubk9jVm9vSm9QWkZPNnJkdDBmSnE1MVVHUE5uSA?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-23T18:34:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "China’s Retaliation Target Might Be Marvell’s $115 Billion Deal for Lumentum",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaDM0ZHBSakw3X2JqVlBRQUJkbVlEY2VhTUNsU0c4ZV9QckxLeE50Zl9DVnNPblNvUW1wSjhYb2RTSkluV01BSHpyeFdjVWx6WlY5UjJHd25mZ1pmSHRhbE1Xa0k4R3gxM3I5cXlIdFZkSzhzU1RESXRrY3dUeVF0RXYtTHlMZVRlOFBB?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-23T15:02:00.000Z"
-      },
-      {
-        "source": "Barron's",
-        "title": "AstraZeneca and 5 Other Biotech Stocks That Are Worth a Hard Look",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjZHRzVEYzJvYTRmTTY4dzJFZE8wWVM3a2txMTNrb3h3WUo3aHFoWGpack9FTXBGNEdUMllMR3NQV3doRU1kWVNmTmRteEZ4Vk0wT3o1VFdMaXZjSTZLU0c3Ul9kQmRrdUtkTVhEbXRMejU2cHJ4cHJmSV9xUjRGams2eWdXREE0ZE1VbGNmUXZ4Q2c?oc=5",
-        "summary": "",
-        "pubDate": "2026-12-24T10:00:00.000Z"
+        "pubDate": "2026-12-25T10:30:00.000Z"
       },
       {
         "source": "Barron's",
@@ -287,78 +259,106 @@
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTmdIVWNEZ0JrUUR6bFJYOXp5WlhuLUdxODNwQ3F6MEpydGQxeE1VblByQ25IV0RoV2dydmQ2WG9abkZQZUpPajdGWnZMVDMycFNrQTlzT2REUllRUFhVaFVVbFJqXy1GZUR6TkZka084aVpueGlVUEx0MkxnZ25NTGpnR2lTN09zNkNhdk55OTBScVlNV2FtcTZfTWtjdHNQOTRkSVE3Mk55VXliS0N1UHdnYmt6Y2dCQktIdnJVSQ?oc=5",
         "summary": "",
         "pubDate": "2026-12-21T21:37:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "Why SpaceX Is the Most Important Company for Industrials in 2027",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRjFBOUpGbTFzbjVONEhUQ1dwcjFwTWxHTDg4ZHZaOG8zVVZFR2NPMzFEcnU0bDdrbzRvMjZQMVdTNHJPUmdac2NLbFd6QWxOWFk5WXZlY1RucmVOeVU0WTI1NDR6NVZXLVlTUXJwSkRjMlNQRndrbm5pZ2VVamdYWTdacHJrTHJMd3hxOVNYSXI?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-24T17:52:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "AstraZeneca and 5 Other Biotech Stocks That Are Worth a Hard Look",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjZHRzVEYzJvYTRmTTY4dzJFZE8wWVM3a2txMTNrb3h3WUo3aHFoWGpack9FTXBGNEdUMllMR3NQV3doRU1kWVNmTmRteEZ4Vk0wT3o1VFdMaXZjSTZLU0c3Ul9kQmRrdUtkTVhEbXRMejU2cHJ4cHJmSV9xUjRGams2eWdXREE0ZE1VbGNmUXZ4Q2c?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-24T16:24:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "4 Reasons Nvidia’s Biggest Fan on Wall Street Cut His Stock Target",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-24T15:07:00.000Z"
+      },
+      {
+        "source": "Barron's",
+        "title": "2 Energy Sectors That Could Shine in 2027, Even If Oil Is Flat",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSFBkQ1FzQlAxQ1J5SFozdHhxOEFSNHY0NFFjQlI4TVlyRUNpYjlhQzRVNlNKWV95SjRiQUc5RTdIYWV2alBEZElTZUdWWmpGTmhmV2pab2x4V051b0o4QzVDd0pFN1ZVUGFJS1g5MUM5clhnOFlQNk1ub1VXcmZoZnFEcGwwOTFIYXBOMy01c3VxSk5ySjNnSWFIU3IxQkg4R1pOckp3?oc=5",
+        "summary": "",
+        "pubDate": "2026-12-24T17:54:00.000Z"
       }
     ],
     "MarketWatch": [
       {
         "source": "MarketWatch",
-        "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-        "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-        "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-        "pubDate": "2026-12-24T16:55:00.000Z"
-      },
-      {
-        "source": "MarketWatch",
         "title": "Is it fair to ask a family member for a loan right before Christmas?",
         "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
         "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-        "pubDate": "2026-12-24T16:46:00.000Z"
-      },
-      {
-        "source": "MarketWatch",
-        "title": "Cyberattacks are driving the next big AI trade",
-        "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
-        "summary": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
-        "pubDate": "2026-12-24T16:45:00.000Z"
+        "pubDate": "2026-12-25T14:30:00.000Z"
       },
       {
         "source": "MarketWatch",
         "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
         "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
         "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-        "pubDate": "2026-12-24T16:30:00.000Z"
-      },
-      {
-        "source": "MarketWatch",
-        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-        "summary": "“Her employer does not offer any retirement plan.”",
-        "pubDate": "2026-12-24T16:15:00.000Z"
-      },
-      {
-        "source": "MarketWatch",
-        "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-        "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-        "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-        "pubDate": "2026-12-24T16:04:00.000Z"
-      },
-      {
-        "source": "MarketWatch",
-        "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-        "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-        "pubDate": "2026-12-24T16:00:00.000Z"
+        "pubDate": "2026-12-25T13:30:00.000Z"
       },
       {
         "source": "MarketWatch",
         "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
         "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
         "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-        "pubDate": "2026-12-24T15:50:00.000Z"
+        "pubDate": "2026-12-25T12:30:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-        "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-        "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-        "pubDate": "2026-12-24T15:45:00.000Z"
+        "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+        "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+        "pubDate": "2026-12-25T11:30:00.000Z"
       },
       {
         "source": "MarketWatch",
-        "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-        "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-        "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-        "pubDate": "2026-12-24T15:35:00.000Z"
+        "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+        "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+        "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
+        "pubDate": "2026-12-25T10:05:00.000Z"
+      },
+      {
+        "source": "MarketWatch",
+        "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+        "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+        "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+        "pubDate": "2026-12-24T21:03:00.000Z"
+      },
+      {
+        "source": "MarketWatch",
+        "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+        "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+        "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+        "pubDate": "2026-12-24T21:00:00.000Z"
+      },
+      {
+        "source": "MarketWatch",
+        "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+        "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+        "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+        "pubDate": "2026-12-24T20:30:00.000Z"
+      },
+      {
+        "source": "MarketWatch",
+        "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+        "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+        "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+        "pubDate": "2026-12-24T19:30:00.000Z"
+      },
+      {
+        "source": "MarketWatch",
+        "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+        "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+        "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+        "pubDate": "2026-12-24T19:08:00.000Z"
       }
     ]
   }
